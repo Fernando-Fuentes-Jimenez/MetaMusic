@@ -1,0 +1,39 @@
+{"tag": "VIVIENDA", "accent": "#ffc83d", "scenes": [
+{"sentences": [
+ {"tts": "Imagina no gastar ni un euro durante más de ocho años. Ni comida, ni luz, nada. Eso es lo que cuesta hoy una casa en España.", "chunks": ["Imagina no gastar ni 1 €", "durante más de 8 años", "Ni comida, ni luz, nada", "Eso cuesta hoy una casa"]}],
+ "elements": [
+  {"type": "emoji", "ch": "🏠", "at": 0, "y": 540, "size": 290},
+  {"type": "text", "at": 0, "delay": 1.4, "text": "+8 AÑOS", "y": 900, "size": 160, "color": "ACC"},
+  {"type": "stamp", "at": 0, "delay": 4.6, "text": "SIN GASTAR", "x": 720, "y": 1080, "rot": -8, "color": "#ff4d6d", "size": 60}]},
+{"sentences": [
+ {"tts": "Según el Banco de España, comprar una vivienda cuesta ya ocho coma tres seis años de los ingresos brutos de un hogar.", "chunks": ["Según el Banco de España,", "una vivienda cuesta", "8,36 años", "de ingresos brutos del hogar"]},
+ {"tts": "O sea, ocho años y cuatro meses de todo lo que entra en casa.", "chunks": ["8 años y 4 meses", "de todo lo que entra en casa"]}],
+ "elements": [
+  {"type": "count", "at": 0, "delay": 2.6, "to": 8.36, "dec": 2, "suffix": " años", "y": 640, "size": 180, "color": "ACC"},
+  {"type": "emoji", "ch": "📆", "at": 1, "delay": 0.3, "y": 900, "size": 170}]},
+{"sentences": [
+ {"tts": "Es el nivel más alto desde principios de dos mil once, justo después de la burbuja. Entonces eran ocho coma cuatro cuatro.", "chunks": ["El nivel más alto", "desde principios de 2011", "tras la burbuja", "entonces: 8,44 años"]}],
+ "elements": [
+  {"type": "bars", "at": 0, "y": 560, "gap": 220, "items": [
+   {"label": "2011", "text": "8,44 años", "frac": 1.0, "at": 0, "delay": 2.0, "color": "#7c86b8"},
+   {"label": "2026", "text": "8,36 años", "frac": 0.99, "at": 0, "delay": 2.8}]},
+  {"type": "stamp", "at": 0, "delay": 4.2, "text": "CASI IGUAL", "x": 540, "y": 1050, "rot": -7, "color": "#ff4d6d", "size": 64}]},
+{"sentences": [
+ {"tts": "Y si pides hipoteca, se lleva cerca del treinta y ocho por ciento de los ingresos brutos.", "chunks": ["Con hipoteca, la cuota se lleva", "cerca del 38 %", "de los ingresos brutos"]},
+ {"tts": "De cada mil euros, unos trescientos ochenta para el banco.", "chunks": ["De cada 1.000 €,", "unos 380 € para el banco"]}],
+ "elements": [
+  {"type": "count", "at": 0, "delay": 1.4, "to": 38, "suffix": " %", "y": 600, "size": 200, "color": "ACC", "out": 1},
+  {"type": "stack", "at": 1, "y": 560, "segments": [
+   {"frac": 0.38, "color": "#ff4d6d", "inside": "380 €", "label": "Hipoteca", "at": 1, "delay": 1.0},
+   {"frac": 0.62, "color": "#3a4570", "inside": "620 €", "label": "Todo lo demás", "at": 1, "delay": 1.6}]},
+  {"type": "emoji", "ch": "🏦", "at": 1, "delay": 2.4, "y": 970, "size": 160}]},
+{"sentences": [
+ {"tts": "Y por zonas: el metro cuadrado en Madrid va por tres mil quinientos ochenta y tres euros, y en Extremadura, mil cincuenta y seis, según Grupo ST.", "chunks": ["Metro cuadrado, según Grupo ST:", "Madrid, 3.583 €", "Extremadura, 1.056 €"]},
+ {"tts": "¿Cuántos años te costaría a ti? Te leo abajo.", "chunks": ["¿Cuántos años te costaría a ti?", "Te leo abajo"]}],
+ "elements": [
+  {"type": "bars", "at": 0, "y": 520, "gap": 190, "items": [
+   {"label": "Madrid", "text": "3.583 €/m²", "frac": 1.0, "at": 0, "delay": 2.6},
+   {"label": "Extremadura", "text": "1.056 €/m²", "frac": 0.295, "at": 0, "delay": 4.0, "color": "#36d399"}]},
+  {"type": "emoji", "ch": "💬", "at": 1, "delay": 0.2, "y": 920, "size": 170},
+  {"type": "footer", "at": 1, "text": "Fuentes: Banco de España (indicadores de vivienda, 2.º trim. 2026), Grupo ST (1.er sem. 2026)"}]}
+]}

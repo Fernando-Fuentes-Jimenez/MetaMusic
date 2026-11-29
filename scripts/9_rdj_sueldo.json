@@ -1,0 +1,265 @@
+{
+ "tag": "SUELDOS DE CINE",
+ "accent": "#ffc83d",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "En dos mil ocho, a Robert Downey Junior le pagaron menos que a uno de sus compañeros de reparto. Hoy es el actor mejor pagado de Marvel.",
+     "chunks": [
+      "En 2008, Robert Downey Jr.",
+      "cobró menos que",
+      "un compañero de reparto",
+      "Hoy es el mejor pagado de Marvel"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "text": "2008",
+     "y": 560,
+     "size": 200,
+     "color": "#c9d2ff"
+    },
+    {
+     "type": "emoji",
+     "ch": "💸",
+     "at": 0,
+     "delay": 2.0,
+     "y": 840,
+     "size": 200
+    },
+    {
+     "type": "stamp",
+     "at": 0,
+     "delay": 4.2,
+     "text": "¿CÓMO?",
+     "x": 760,
+     "y": 1060,
+     "rot": -8,
+     "color": "ACC",
+     "size": 66
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Por la primera Iron Man cobró unos quinientos mil dólares, según se ha publicado.",
+     "chunks": [
+      "Por Iron Man (2008)",
+      "unos 500.000 $",
+      "según se ha publicado"
+     ]
+    },
+    {
+     "tts": "Terrence Howard, que hacía de su amigo Rhodey, se llevó entre tres millones y medio y cuatro millones y medio.",
+     "chunks": [
+      "Terrence Howard (Rhodey)",
+      "se llevó entre",
+      "3,5 y 4,5 millones de $"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "bars",
+     "at": 0,
+     "y": 560,
+     "gap": 220,
+     "items": [
+      {
+       "label": "Downey Jr.",
+       "text": "0,5 M$",
+       "frac": 0.11,
+       "at": 0,
+       "delay": 1.2
+      },
+      {
+       "label": "Howard",
+       "text": "3,5-4,5 M$",
+       "frac": 1.0,
+       "at": 1,
+       "delay": 1.6,
+       "color": "#4cc9f0"
+      }
+     ]
+    },
+    {
+     "type": "footer",
+     "at": 1,
+     "y": 1100,
+     "text": "Cifras publicadas por la prensa (SensaCine, Looper); no oficiales"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Pero la película fue un éxito, y él negoció porcentajes de taquilla.",
+     "chunks": [
+      "Pero la película triunfó",
+      "y él negoció",
+      "parte de la taquilla"
+     ]
+    },
+    {
+     "tts": "Según Variety, con Marvel ha ganado entre quinientos y seiscientos millones de dólares.",
+     "chunks": [
+      "Según Variety, con Marvel",
+      "ha ganado entre",
+      "500 y 600 millones de $"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "📈",
+     "at": 0,
+     "y": 580,
+     "size": 240,
+     "out": 1
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "text": "Con Marvel:",
+     "y": 480,
+     "size": 64,
+     "w": "bold",
+     "color": "#c9d2ff"
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "delay": 1.6,
+     "text": "500-600 M$",
+     "y": 680,
+     "size": 120,
+     "color": "ACC"
+    },
+    {
+     "type": "stamp",
+     "at": 1,
+     "delay": 3.6,
+     "text": "x 1.000",
+     "x": 540,
+     "y": 920,
+     "rot": -8,
+     "color": "#36d399",
+     "size": 90
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Y ahora vuelve como el villano, el Doctor Doom. Según Puck, por Doomsday y Secret Wars cobrará más de cien millones de dólares.",
+     "chunks": [
+      "Ahora vuelve como villano:",
+      "Doctor Doom",
+      "Según Puck, por 2 películas:",
+      "más de 100 millones de $"
+     ]
+    },
+    {
+     "tts": "Y según Variety, con jet privado y seguridad incluidos.",
+     "chunks": [
+      "Y según Variety,",
+      "con jet privado",
+      "y seguridad incluidos"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "count",
+     "at": 0,
+     "delay": 3.0,
+     "to": 100,
+     "prefix": "+",
+     "suffix": " M$",
+     "y": 620,
+     "size": 190,
+     "color": "ACC",
+     "out": 1
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "delay": 3.4,
+     "text": "por 2 películas",
+     "y": 760,
+     "size": 64,
+     "w": "bold",
+     "color": "#c9d2ff",
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "✈️",
+     "at": 1,
+     "delay": 0.2,
+     "x": 330,
+     "y": 640,
+     "size": 220
+    },
+    {
+     "type": "emoji",
+     "ch": "🕶️",
+     "at": 1,
+     "delay": 1.0,
+     "x": 750,
+     "y": 640,
+     "size": 220
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Vengadores: Doomsday se estrena el dieciocho de diciembre. Y muy pronto, en el canal, todo el dinero de la saga en un vídeo largo.",
+     "chunks": [
+      "Vengadores: Doomsday,",
+      "el 18 de diciembre",
+      "Muy pronto en el canal:",
+      "todo el dinero de la saga"
+     ]
+    },
+    {
+     "tts": "¿Lo vale? Te leo en comentarios.",
+     "chunks": [
+      "¿Lo vale?",
+      "Te leo en comentarios"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "text": "18 DIC",
+     "y": 620,
+     "size": 170,
+     "color": "ACC"
+    },
+    {
+     "type": "emoji",
+     "ch": "🤔",
+     "at": 1,
+     "delay": 0.2,
+     "y": 860,
+     "size": 200
+    },
+    {
+     "type": "footer",
+     "at": 1,
+     "text": "Fuentes: Variety y Puck (vía ScreenCrush y Celebrity Net Worth, 2024), SensaCine"
+    }
+   ]
+  }
+ ]
+}

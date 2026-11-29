@@ -1,0 +1,304 @@
+{
+ "tag": "CINE",
+ "accent": "#ff4d6d",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "Vengadores: Endgame recuperó su presupuesto en un solo fin de semana. Y solo en Estados Unidos.",
+     "chunks": [
+      "Vengadores: Endgame",
+      "recuperó su presupuesto",
+      "en UN fin de semana",
+      "y solo en EE. UU."
+     ]
+    },
+    {
+     "tts": "Vamos con las cuentas.",
+     "chunks": [
+      "Vamos con las cuentas"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🎬",
+     "at": 0,
+     "y": 520,
+     "size": 260,
+     "hop": [
+      1
+     ]
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "delay": 1.6,
+     "text": "1 FIN DE SEMANA",
+     "y": 860,
+     "size": 110,
+     "color": "ACC"
+    },
+    {
+     "type": "stamp",
+     "at": 1,
+     "delay": 0.1,
+     "text": "¿EN SERIO?",
+     "x": 700,
+     "y": 1070,
+     "rot": -8,
+     "color": "#ffc83d",
+     "size": 66
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Hacerla costó trescientos cincuenta y seis millones de dólares, según Box Office Mojo.",
+     "chunks": [
+      "Hacerla costó",
+      "356 millones de $",
+      "según Box Office Mojo"
+     ]
+    },
+    {
+     "tts": "Y su primer fin de semana en Estados Unidos y Canadá sumó trescientos cincuenta y siete. Un millón más que todo el presupuesto.",
+     "chunks": [
+      "Su estreno en EE. UU. y Canadá:",
+      "357 millones de $",
+      "1 millón más",
+      "que todo el presupuesto"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "text": "Presupuesto",
+     "y": 450,
+     "size": 60,
+     "w": "bold",
+     "color": "#c9d2ff"
+    },
+    {
+     "type": "count",
+     "at": 0,
+     "delay": 0.6,
+     "to": 356,
+     "suffix": " M$",
+     "y": 600,
+     "size": 150,
+     "color": "#ffffff"
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "text": "1.er fin de semana",
+     "y": 800,
+     "size": 60,
+     "w": "bold",
+     "color": "#c9d2ff"
+    },
+    {
+     "type": "count",
+     "at": 1,
+     "delay": 1.2,
+     "to": 357,
+     "suffix": " M$",
+     "y": 950,
+     "size": 150,
+     "color": "ACC"
+    },
+    {
+     "type": "stamp",
+     "at": 1,
+     "delay": 3.6,
+     "text": "+1 M$",
+     "x": 820,
+     "y": 1100,
+     "rot": -10,
+     "color": "#36d399",
+     "size": 60
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "En total, en todo el mundo, dos mil setecientos noventa y nueve millones de dólares.",
+     "chunks": [
+      "En todo el mundo:",
+      "2.799 millones de $"
+     ]
+    },
+    {
+     "tts": "Casi ocho veces lo que costó. Y siete de cada diez dólares vinieron de fuera de Estados Unidos.",
+     "chunks": [
+      "Casi 8 veces lo que costó",
+      "y 7 de cada 10 dólares",
+      "vinieron de fuera de EE. UU."
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "count",
+     "at": 0,
+     "delay": 0.6,
+     "to": 2799,
+     "suffix": " M$",
+     "y": 560,
+     "size": 150,
+     "color": "#ffd34d",
+     "dur": 1.6
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "text": "≈ x 8",
+     "y": 760,
+     "size": 140,
+     "color": "ACC"
+    },
+    {
+     "type": "stack",
+     "at": 1,
+     "delay": 0,
+     "y": 860,
+     "segments": [
+      {
+       "frac": 0.307,
+       "color": "#4cc9f0",
+       "label": "EE. UU. y Canadá: 31 %",
+       "at": 1,
+       "delay": 2.2
+      },
+      {
+       "frac": 0.693,
+       "color": "ACC",
+       "label": "Resto del mundo: 69 %",
+       "at": 1,
+       "delay": 2.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Ojo: Disney no se queda todo. Una parte de cada entrada es para los cines.",
+     "chunks": [
+      "Ojo: Disney no se queda todo.",
+      "Parte de cada entrada",
+      "es para los cines"
+     ]
+    },
+    {
+     "tts": "Aun así, fue la película más taquillera de la historia hasta que Avatar la volvió a adelantar.",
+     "chunks": [
+      "Aun así, fue la más taquillera",
+      "de la historia",
+      "hasta que Avatar",
+      "la volvió a adelantar"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🎟️",
+     "at": 0,
+     "x": 330,
+     "y": 600,
+     "size": 220,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "🍿",
+     "at": 0,
+     "delay": 1.4,
+     "x": 750,
+     "y": 600,
+     "size": 220,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "🏆",
+     "at": 1,
+     "delay": 0.2,
+     "y": 600,
+     "size": 260
+    },
+    {
+     "type": "stamp",
+     "at": 1,
+     "delay": 2.6,
+     "text": "N.º 2",
+     "x": 540,
+     "y": 960,
+     "rot": -8,
+     "color": "#ffc83d",
+     "size": 80
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "El dieciocho de diciembre llega Vengadores: Doomsday. ¿Cuánto dinero ha movido toda la saga? Lo vemos muy pronto en un vídeo largo en el canal.",
+     "chunks": [
+      "El 18 de diciembre:",
+      "Vengadores: Doomsday",
+      "¿Cuánto ha movido toda la saga?",
+      "Vídeo largo muy pronto en el canal"
+     ]
+    },
+    {
+     "tts": "¿Crees que superará a Endgame? Te leo abajo.",
+     "chunks": [
+      "¿Superará a Endgame?",
+      "Te leo abajo"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "text": "18 DIC",
+     "y": 600,
+     "size": 170,
+     "color": "ACC"
+    },
+    {
+     "type": "emoji",
+     "ch": "🍿",
+     "at": 0,
+     "delay": 0.4,
+     "y": 820,
+     "size": 180,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "💬",
+     "at": 1,
+     "delay": 0.3,
+     "y": 880,
+     "size": 180
+    },
+    {
+     "type": "footer",
+     "at": 1,
+     "text": "Fuente: Box Office Mojo (Avengers: Endgame, 2019, sin el reestreno de 2026)"
+    }
+   ]
+  }
+ ]
+}

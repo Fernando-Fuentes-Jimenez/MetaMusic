@@ -1,9 +1,9 @@
-# Pasta Clara: publica cada día a las 19:00 (hora de Madrid en invierno) el Short del calendario.
+# Pasta Clara: cada 15 min publica las entradas del calendario cuya fecha+hora (Madrid; sin hora → 19:00) ya ha llegado.
 # El script y el calendario viven en la rama pasta-clara-media.
 name: Pasta Clara - publicar Short
 on:
   schedule:
-    - cron: "3 18 * * *"  # minuto 3 y no 0: a las en punto GitHub va saturado y retrasa más
+    - cron: "2,17,32,47 * * * *"  # cada 15 min, evitando el minuto 0 (GitHub va saturado y retrasa)
   workflow_dispatch:
     inputs:
       fecha:

@@ -109,7 +109,8 @@
    "description": "Un bocadillo y un refresco cuestan 1,10 € en total. El bocadillo cuesta 1 € más que el refresco. ¿Cuánto cuesta el refresco? Tienes 5 segundos… Si te ha salido 10 céntimos, has caído: la respuesta es 5 céntimos (y el bocadillo, 1,05 €).\n\n¿Lo acertaste a la primera? 👇\n\nFuentes: Shane Frederick, «Cognitive Reflection and Decision Making», Journal of Economic Perspectives (2005); Daniel Kahneman, «Pensar rápido, pensar despacio» (2011).\n\n#reto #acertijo #matematicas #psicologia #dinero\n\nPasta Clara: la economía de España explicada en 1 minuto. Nuevo vídeo de lunes a viernes.",
    "tags": "reto,acertijo,reto matemático,bate y pelota,test de reflexión cognitiva,psicología,pasta clara",
    "categoryId": "27",
-   "n8n": true
+   "n8n": true,
+   "formato": "reto"
   }
  ]
 }

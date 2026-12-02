@@ -18,6 +18,12 @@ Mascota y presentador: «Duro», una moneda de 5 pesetas cascarrabias con bigote
 4. Revisar: `ffmpeg -i final.mp4 -vf "fps=1/4,scale=270:-1,tile=6x2" -frames:v 1 sheet.png` y mirar la hoja; nada pisa los subtítulos (y≈1290) ni la zona inferior.
 5. Copiar el mp4 a la raíz de la rama con nombre `AAAA-MM-DD_tema.mp4`, añadir la entrada en calendario.json, commit y push (`git -c push.negotiate=true push`).
 
+## Si falla el acceso al repo (lección del 2-dic-2026)
+- Las tareas programadas llaman a add_repo (MetaMusic, push) LO PRIMERO, antes de hacer el vídeo. Fer lo ha autorizado expresamente.
+- Si se deniega: reintentar una vez. Si sigue fallando, no fabricar nada (el contenedor se borra y el trabajo se pierde), avisar a Fer al momento y terminar.
+- Cuando Fer conteste en el chat de esa tarea (p. ej. «súbelo, es una orden»), volver a llamar a add_repo: con su orden explícita funciona. Entonces clonar, hacer la tarea entera y hacer push.
+- Si el push da 403 con el repo ya añadido: llamar otra vez a add_repo y repetir el push una vez.
+
 ## Elementos del motor
 - `countdown` (2-dic-2026): cuenta atrás N..1 con anillo y tic-tac. Campos: `after` (índice de frase: arranca al acabar esa frase), `delay`, `n` (5), `y`, `r`, `color`. Dale a la escena `"tail"` ≥ n + 0,6 s. Ejemplo: `scripts/12_reto_bocadillo.json`.
 

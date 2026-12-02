@@ -1,0 +1,273 @@
+{
+ "tag": "RETO",
+ "accent": "#4cc9f0",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "Casi todo el mundo falla este reto. Hasta la mitad de los estudiantes de Harvard. ¿Tú también?",
+     "chunks": [
+      "Casi todo el mundo",
+      "falla este reto",
+      "Hasta la mitad en Harvard",
+      "¿Tú también?"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🧠",
+     "at": 0,
+     "y": 600,
+     "size": 260
+    },
+    {
+     "type": "stamp",
+     "at": 0,
+     "delay": 2.0,
+     "text": "50 % FALLA",
+     "x": 540,
+     "y": 960,
+     "rot": -8,
+     "color": "ACC",
+     "size": 80
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Un bocadillo y un refresco cuestan un euro con diez en total.",
+     "chunks": [
+      "Bocadillo + refresco",
+      "= 1,10 € en total"
+     ]
+    },
+    {
+     "tts": "El bocadillo cuesta un euro más que el refresco. ¿Cuánto cuesta el refresco?",
+     "chunks": [
+      "El bocadillo cuesta",
+      "1 € MÁS que el refresco",
+      "¿Cuánto cuesta el refresco?"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🥪",
+     "at": 0,
+     "x": 330,
+     "y": 500,
+     "size": 210
+    },
+    {
+     "type": "emoji",
+     "ch": "🥤",
+     "at": 0,
+     "delay": 0.6,
+     "x": 750,
+     "y": 500,
+     "size": 210
+    },
+    {
+     "type": "text",
+     "at": 0,
+     "delay": 1.6,
+     "text": "= 1,10 €",
+     "y": 780,
+     "size": 120,
+     "color": "ACC"
+    },
+    {
+     "type": "stamp",
+     "at": 1,
+     "delay": 0.4,
+     "text": "+1 € MÁS",
+     "x": 540,
+     "y": 990,
+     "rot": -6,
+     "color": "#ffd34d",
+     "size": 76
+    },
+    {
+     "type": "emoji",
+     "ch": "🥤",
+     "at": 1,
+     "delay": 2.6,
+     "x": 430,
+     "y": 1130,
+     "size": 130
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "delay": 2.8,
+     "text": "= ¿?",
+     "x": 640,
+     "y": 1170,
+     "size": 110,
+     "color": "ACC"
+    }
+   ]
+  },
+  {
+   "tail": 5.6,
+   "sentences": [
+    {
+     "tts": "Tienes cinco segundos.",
+     "chunks": [
+      "Tienes 5 segundos"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "countdown",
+     "after": 0,
+     "delay": 0.2,
+     "n": 5,
+     "y": 700,
+     "r": 230,
+     "color": "ACC"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Si has dicho diez céntimos, has caído. Con diez céntimos, el bocadillo costaría un euro con diez, y juntos sumarían un euro con veinte.",
+     "chunks": [
+      "¿Has dicho 10 céntimos?",
+      "Has caído",
+      "Bocadillo: 1,10 €",
+      "Total: 1,20 €. ¡Mal!"
+     ]
+    },
+    {
+     "tts": "Truco: el refresco cuenta dos veces. Quita el euro de más, y quedan diez céntimos para dos refrescos.",
+     "chunks": [
+      "Truco: el refresco",
+      "cuenta 2 veces",
+      "1,10 − 1 = 0,10 €",
+      "para 2 refrescos"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "at": 0,
+     "text": "0,10 €",
+     "y": 560,
+     "size": 170,
+     "color": "#ff5f5f",
+     "out": 1
+    },
+    {
+     "type": "stamp",
+     "at": 0,
+     "delay": 1.2,
+     "text": "TRAMPA",
+     "x": 540,
+     "y": 800,
+     "rot": -10,
+     "color": "#ff5f5f",
+     "size": 90,
+     "out": 1
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "text": "2 refrescos + 1 € = 1,10 €",
+     "y": 560,
+     "size": 84,
+     "color": "#ffffff"
+    },
+    {
+     "type": "text",
+     "at": 1,
+     "delay": 2.6,
+     "text": "2 refrescos = 0,10 €",
+     "y": 760,
+     "size": 100,
+     "color": "ACC"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "El refresco cuesta cinco céntimos, y el bocadillo, un euro con cinco.",
+     "chunks": [
+      "Refresco: 0,05 €",
+      "Bocadillo: 1,05 €"
+     ]
+    },
+    {
+     "tts": "Comprobamos: juntos, un euro con diez, y la diferencia, justo un euro.",
+     "chunks": [
+      "Juntos: 1,10 €",
+      "Diferencia: 1 €"
+     ]
+    },
+    {
+     "tts": "Es el reto más famoso del test de Shane Frederick, de dos mil cinco. ¿Lo acertaste a la primera? Dímelo en comentarios.",
+     "chunks": [
+      "Test de Shane Frederick (2005)",
+      "¿Lo acertaste a la primera?",
+      "Dímelo en comentarios"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "bars",
+     "at": 0,
+     "y": 470,
+     "gap": 200,
+     "items": [
+      {
+       "label": "Refresco",
+       "text": "0,05 €",
+       "frac": 0.05,
+       "at": 0,
+       "delay": 0.2
+      },
+      {
+       "label": "Bocadillo",
+       "text": "1,05 €",
+       "frac": 1.0,
+       "at": 0,
+       "delay": 1.8,
+       "color": "#ffd34d"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "at": 1,
+     "delay": 0.6,
+     "text": "¡CUADRA!",
+     "x": 540,
+     "y": 900,
+     "rot": -5,
+     "color": "#36d399",
+     "size": 90
+    },
+    {
+     "type": "confetti",
+     "at": 1,
+     "delay": 0.6
+    },
+    {
+     "type": "footer",
+     "at": 2,
+     "y": 1100,
+     "text": "Fuente: S. Frederick (2005), Journal of Economic Perspectives; D. Kahneman, Pensar rápido, pensar despacio (2011)"
+    }
+   ]
+  }
+ ]
+}

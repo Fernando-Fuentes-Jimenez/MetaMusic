@@ -58,6 +58,21 @@ def sfx(total, sr, starts):
         out[p0:p0 + L] += 0.35 * y * np.sin(np.pi * tp) ** 2
     return out.astype(np.float32)
 
+def ticks(total, sr, script, T):
+    """Tic-tac para los elementos countdown: un golpe por segundo, el último más grave."""
+    n = int(total * sr); out = np.zeros(n)
+    for sc, tm in zip(script["scenes"], T["scenes"]):
+        for e in sc["elements"]:
+            if e["type"] != "countdown": continue
+            t0 = tm["start"] + (tm["sentences"][e["after"]]["end"] if "after" in e else tm["sentences"][e.get("at", 0)]["start"]) + e.get("delay", 0)
+            for k in range(e.get("n", 5)):
+                p0 = int((t0 + k) * sr); L = int(0.07 * sr)
+                if p0 + L > n: continue
+                tp = np.arange(L) / sr; fq = 1900 if k % 2 == 0 else 1500
+                if k == e.get("n", 5) - 1: fq = 1100
+                out[p0:p0 + L] += 0.5 * np.exp(-tp * 70) * np.sin(2 * np.pi * fq * tp)
+    return out.astype(np.float32)
+
 def main(script_p, out, sheet=False):
     os.makedirs(out, exist_ok=True)
     run([PY, ENG + "tts.py", script_p, out])
@@ -74,7 +89,8 @@ def main(script_p, out, sheet=False):
         for i in range(len(jobs)): fl.write(f"file 'scene{i}.mp4'\n")
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", out + "/list.txt", "-c", "copy", out + "/video.mp4"])
     sf.write(out + "/music.wav", music(total, sr), sr)
-    sf.write(out + "/sfx.wav", sfx(total, sr, [s["start"] for s in T["scenes"][1:]]), sr)
+    S = json.load(open(script_p))
+    sf.write(out + "/sfx.wav", sfx(total, sr, [s["start"] for s in T["scenes"][1:]]) + ticks(total, sr, S, T), sr)
     fc = ("[0:a]highpass=f=75,equalizer=f=140:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.2:g=2.5,"
           "acompressor=threshold=-20dB:ratio=3:attack=5:release=90,aecho=0.8:0.8:45:0.07,asplit=2[v][vk];"
           "[1:a]volume=0.55[m];[m][vk]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=350[md];"

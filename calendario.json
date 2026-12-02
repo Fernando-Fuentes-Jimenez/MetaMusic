@@ -1,6 +1,6 @@
 {
  "canal": "Pasta Clara",
- "hora_publicacion": "19:00 Europe/Madrid",
+ "hora_publicacion": "19:00 Europe/Madrid (o el campo \"hora\" de cada entrada)",
  "videos": [
   {
    "fecha": "2026-11-24",
@@ -98,6 +98,16 @@
    "title": "¿Cuántos años de sueldo cuesta una casa en España? 🏠 #shorts",
    "description": "Según el Banco de España, comprar vivienda cuesta ya 8,36 años de ingresos brutos de un hogar, el nivel más alto desde principios de 2011 (8,44). Con hipoteca, la cuota se lleva cerca del 38 % de los ingresos brutos. Y el metro cuadrado: Madrid 3.583 €, Extremadura 1.056 €.\n\n¿Cuántos años te costaría a ti? 👇\n\nFuentes: Banco de España, indicadores del mercado de la vivienda (datos a junio de 2026, vía El Independiente); Grupo ST, informe de tendencias 1.er semestre 2026.\n\n#vivienda #hipoteca #pisos #economia\n\nPasta Clara: la economía de España explicada en 1 minuto. Nuevo vídeo de lunes a viernes.",
    "tags": "vivienda,precio vivienda,hipoteca,comprar casa,banco de españa,economía,pasta clara",
+   "categoryId": "27",
+   "n8n": true
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "14:00",
+   "url": "https://raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/2026-12-02_reto_bocadillo.mp4",
+   "title": "Casi todos fallan este reto: ¿cuánto cuesta el refresco? 🥪 #shorts",
+   "description": "Un bocadillo y un refresco cuestan 1,10 € en total. El bocadillo cuesta 1 € más que el refresco. ¿Cuánto cuesta el refresco? Tienes 5 segundos… Si te ha salido 10 céntimos, has caído: la respuesta es 5 céntimos (y el bocadillo, 1,05 €).\n\n¿Lo acertaste a la primera? 👇\n\nFuentes: Shane Frederick, «Cognitive Reflection and Decision Making», Journal of Economic Perspectives (2005); Daniel Kahneman, «Pensar rápido, pensar despacio» (2011).\n\n#reto #acertijo #matematicas #psicologia #dinero\n\nPasta Clara: la economía de España explicada en 1 minuto. Nuevo vídeo de lunes a viernes.",
+   "tags": "reto,acertijo,reto matemático,bate y pelota,test de reflexión cognitiva,psicología,pasta clara",
    "categoryId": "27",
    "n8n": true
   }

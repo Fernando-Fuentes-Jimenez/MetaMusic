@@ -141,8 +141,8 @@ def appear(e, st):
     at = e.get("at", 0)
     return st[at] + e.get("delay", 0.0) if isinstance(at, int) else at
 
-def draw_element(c, e, t, st, acc, scene_end):
-    t0 = appear(e, st)
+def draw_element(c, e, t, st, acc, scene_end, en=None):
+    t0 = (en[e["after"]] + e.get("delay", 0.0)) if ("after" in e and en) else appear(e, st)
     if t < t0: return
     lt = t - t0
     alpha = clamp(lt / 0.18)
@@ -284,6 +284,25 @@ def draw_element(c, e, t, st, acc, scene_end):
             c.save(); c.translate(px, py); c.rotate(lt * rnd.uniform(200, 700))
             c.drawRect(skia.Rect.MakeXYWH(-9, -5, 18, 10), skia.Paint(Color=col(cc, alpha * clamp(2.5 - lt)), AntiAlias=True))
             c.restore()
+    elif typ == "countdown":
+        # cuenta atrás N..1 (un número por segundo) con anillo que se vacía; tic-tac en build.py
+        n = e.get("n", 5); r = e.get("r", 230)
+        k = int(lt)
+        if k >= n:
+            if lt < n + 0.5:
+                q = (lt - n) / 0.5
+                draw_text(c, e.get("end", "¡TIEMPO!"), x, y + 40, 130 * (1 + 0.3 * ease_out(q)), "#ff5f5f", "black", "center", alpha * (1 - q))
+            return
+        frac = 1 - (lt - k)
+        c.drawCircle(x, y, r, skia.Paint(Color=col("#ffffff", 0.10 * alpha), AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=34))
+        rc = color
+        if n - k <= 2: rc = "#ff5f5f"
+        c.drawArc(skia.Rect.MakeXYWH(x - r, y - r, 2 * r, 2 * r), -90, 360 * frac, False,
+                  skia.Paint(Color=col(rc, alpha), AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=34, StrokeCap=skia.Paint.kRound_Cap))
+        s = back((lt - k) / 0.3, 2.4)
+        c.save(); c.translate(x, y + 85); c.scale(s, s)
+        draw_text(c, str(n - k), 0, 0, 240, rc, "black", "center", alpha)
+        c.restore()
     elif typ == "footer":
         draw_text(c, e["text"], 540, e.get("y", 1160), 30, "#9aa6d6", "semi", "center", alpha * 0.9, shadow=False, maxw=960)
 
@@ -312,6 +331,7 @@ def main(script_p, timing_p, env_p, idx, out):
     idx = int(idx); sc = S["scenes"][idx]; tm = T["scenes"][idx]
     acc = S["accent"]; bg = Background(acc, idx)
     st = [s["start"] for s in tm["sentences"]]
+    en = [s["end"] for s in tm["sentences"]]
     nfr = tm["frames"]; dur = nfr / FPS
     last = idx == len(S["scenes"]) - 1
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(FPS),
@@ -332,7 +352,7 @@ def main(script_p, timing_p, env_p, idx, out):
         c.save()
         c.translate(540 + math.sin(gt * 0.35) * 10, 760 + math.cos(gt * 0.28) * 8); c.scale(z, z); c.translate(-540, -760)
         for e in sc["elements"]:
-            draw_element(c, e, t, st, acc, dur)
+            draw_element(c, e, t, st, acc, dur, en)
         c.restore()
         # header pill
         f = font("xbold", 34); lab = "PASTA CLARA  ·  " + S["tag"]; tw = text_w(f, lab)

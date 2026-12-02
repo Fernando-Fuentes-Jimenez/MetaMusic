@@ -21,20 +21,26 @@ def ya_subidos(h):
     r = requests.get(f"{API}/playlistItems", params={"part": "snippet", "playlistId": up, "maxResults": 50}, headers=h, timeout=30).json()
     return {i["snippet"]["title"] for i in r.get("items", [])}
 
+def cuando(v, tz):
+    """Momento de publicación de una entrada: fecha + hora (HH:MM, Madrid). Sin hora → 19:00."""
+    h, m = (v.get("hora") or "19:00").split(":")
+    return datetime.datetime.combine(datetime.date.fromisoformat(v["fecha"]), datetime.time(int(h), int(m)), tz)
+
 def main():
+    tz = zoneinfo.ZoneInfo("Europe/Madrid")
+    ahora = datetime.datetime.now(tz)
     fecha = os.environ.get("FECHA")
-    if not fecha:
-        # Ejecución programada (19:00 Madrid). GitHub a veces la retrasa horas: si arranca de madrugada
-        # ya es "mañana" y publicaría el vídeo del día siguiente antes de tiempo. Antes de las 18:00
-        # se usa la fecha de ayer (si ya estaba subido, no hace nada; si no, recupera el retrasado).
-        ahora = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Madrid"))
-        dia = ahora.date() if ahora.hour >= 18 else ahora.date() - datetime.timedelta(days=1)
-        fecha = dia.isoformat()
-        print("Hora Madrid:", ahora.strftime("%Y-%m-%d %H:%M"), "→ fecha a publicar:", fecha)
     cal = requests.get(RAW + "calendario.json", timeout=30).json()
-    hoy = [v for v in cal["videos"] if v["fecha"] == fecha and v.get("n8n", True) is not False]
+    vids = [v for v in cal["videos"] if v.get("n8n", True) is not False]
+    if fecha:  # lanzamiento manual: todo lo de esa fecha, sin mirar la hora
+        hoy = [v for v in vids if v["fecha"] == fecha]
+    else:
+        # Ejecución programada cada 15 min: publica lo que ya ha llegado a su fecha+hora en las últimas 30 h
+        # (recupera ejecuciones que GitHub retrase u omita, sin resucitar vídeos antiguos).
+        hoy = [v for v in vids if datetime.timedelta(0) <= ahora - cuando(v, tz) <= datetime.timedelta(hours=30)]
+        print("Hora Madrid:", ahora.strftime("%Y-%m-%d %H:%M"), "→ pendientes:", len(hoy))
     if not hoy:
-        print("Nada que publicar el", fecha); return
+        print("Nada que publicar"); return
     h = {"Authorization": f"Bearer {token()}"}
     subidos = ya_subidos(h)
     for v in hoy:

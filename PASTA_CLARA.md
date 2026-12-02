@@ -7,8 +7,8 @@ Mascota y presentador: «Duro», una moneda de 5 pesetas cascarrabias con bigote
 - Rama `pasta-clara-media` de este repo (Fernando-Fuentes-Jimenez/MetaMusic) = carpeta del proyecto.
 - `engine/`: motor de vídeo (tts.py, render.py, build.py, branding.py). `engine/setup.sh` lo instala en /home/claude.
 - `scripts/*.json`: guiones (escenas → frases con `tts` y `chunks` de subtítulo + `elements` animados). Úsalos como plantilla.
-- `calendario.json`: lo lee cada día a las 19:00 (Madrid) la GitHub Action `.github/workflows/pasta-clara-publicar.yml` de la rama main, que ejecuta `publish_youtube.py` y publica el vídeo cuya `fecha` es hoy (si `n8n` no es false; no repite títulos ya subidos).
-  Cada entrada: fecha (YYYY-MM-DD), url (raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/<archivo>.mp4), title (≤100 car., acaba en #shorts), description, tags (separados por comas), categoryId "27".
+- `calendario.json`: lo lee cada 15 min la GitHub Action `.github/workflows/pasta-clara-publicar.yml` de la rama main, que ejecuta `publish_youtube.py` y publica cada entrada cuando llega su `fecha` + `hora` (Madrid; sin `hora` → 19:00), con margen de 30 h para recuperar retrasos (si `n8n` no es false; no repite títulos ya subidos).
+  Cada entrada: fecha (YYYY-MM-DD), url (raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/<archivo>.mp4), title (≤100 car., acaba en #shorts), description, tags (separados por comas), categoryId "27", y opcional hora ("HH:MM", hora de Madrid).
 - Windsor.ai (conector YouTube, cuenta 118451 = canal Pasta Clara): leer estadísticas y comentarios, responder/moderar, editar título/descr./etiquetas. La subida de vídeos por Windsor está bloqueada (rate limit): NO subir por Windsor, para eso está la GitHub Action.
 
 ## Fabricar un vídeo
@@ -17,6 +17,9 @@ Mascota y presentador: «Duro», una moneda de 5 pesetas cascarrabias con bigote
 3. `/home/claude/venv_st/bin/python /home/claude/engine/build.py <guion.json> /home/claude/out/<n>` → `final.mp4` (~80 s de render).
 4. Revisar: `ffmpeg -i final.mp4 -vf "fps=1/4,scale=270:-1,tile=6x2" -frames:v 1 sheet.png` y mirar la hoja; nada pisa los subtítulos (y≈1290) ni la zona inferior.
 5. Copiar el mp4 a la raíz de la rama con nombre `AAAA-MM-DD_tema.mp4`, añadir la entrada en calendario.json, commit y push (`git -c push.negotiate=true push`).
+
+## Elementos del motor
+- `countdown` (2-dic-2026): cuenta atrás N..1 con anillo y tic-tac. Campos: `after` (índice de frase: arranca al acabar esa frase), `delay`, `n` (5), `y`, `r`, `color`. Dale a la escena `"tail"` ≥ n + 0,6 s. Ejemplo: `scripts/12_reto_bocadillo.json`.
 
 ## Formatos y temas (decidido por Fer, 24-11-2026)
 Objetivo: visualizaciones y suscriptores. Todo en este mismo canal.

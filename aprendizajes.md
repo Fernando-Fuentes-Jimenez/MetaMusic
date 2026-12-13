@@ -1,41 +1,42 @@
 # Aprendizajes Pasta Clara (análisis de los domingos)
-Actualizado: 7-dic-2026 (semana 30-nov/6-dic: 5 Shorts publicados; regalos de Navidad no llegó a salir).
-Léelo antes de cada vídeo y aplícalo.
+Actualizado: 13-dic-2026 (semana 7-13 dic). Léelo antes de cada vídeo y aplícalo.
 
-## Qué pasó (views totales a 7-dic)
-- Mejores: sueldo de Downey Jr. 1.360 (27 likes, 2 subs) · reto del bocadillo 1.222 (60 % retención,
-  3 subs, el único con comentarios) · taquilla de Endgame 1.142.
-- Peores: vivienda/años de sueldo 5 views (muerto) · Zara/cada euro 643 (77 % retención pero poca difusión).
-- Semana anterior: todos ~1.200 salvo Black Friday (438, 2.º vídeo del mismo día).
-- Casi todos se quedan en ~1.200: YouTube los prueba y no los empuja más. Lo que rompe ese techo
-  son los likes + comentarios + subs en las primeras horas.
+## Qué pasó esta semana
+- Semana PERDIDA: del 7 al 12-dic no salió ningún Short (las tareas no llegaron a subir nada al
+  calendario). Solo el 13-dic se programó «regalos de Navidad» (19:30, vídeo del 1-dic). El largo de Dune no se hizo.
+- Resultado: ~17 views en toda la semana (la anterior: ~4.400). Los Shorts viejos ya no reciben nada
+  (1-5 views/semana): un Short vive 3-4 días. Sin publicar a diario, el canal está a cero.
+- REGLA N.º 1: publicar SIEMPRE. Un vídeo normal hoy vale más que uno perfecto que no sale.
+  Si el repo ya está en /home/claude/metamusic, NO llames a add_repo: fabrica, commit y push.
+  Tras el push, comprueba que la Action dice «Subido (programado…)» y si no, avisa a Fer.
+- Mejores históricos (semana 30-nov): Downey Jr. 1.360 (27 likes, 2 subs) · reto bocadillo 1.222
+  (60 % retención, 3 subs, único con comentario) · Endgame 1.142. Peor: vivienda/años de sueldo (5).
+- Techo de ~1.200 views: lo rompen likes + comentarios + subs en las primeras horas.
 
 ## General (todos los formatos)
-- Comentarios ≈ 0. Cierra con pregunta cerrada y fácil (A o B, un número, sí/no), en texto grande
+- Comentarios ≈ 0. Cierra con pregunta cerrada y fácil (A/B, un número, sí/no) en texto grande
   en pantalla además de en la voz: «¿Lo vale? Escribe SÍ o NO».
 - Gancho = la cifra-sorpresa o el reto en la 1.ª frase, sin introducción. Ideal 40-46 s.
-- Un vídeo por formato y día; nunca 2 entradas del mismo formato el mismo día.
-- La Action publica con horas de retraso (GitHub la lanza cada 6-24 h). Usa siempre la fecha de hoy.
+- Un vídeo por formato y día; pon siempre "formato" y "hora" en calendario.json (si no, no se puede analizar).
+- Fecha = hoy y hora del formato; la Action lo programa a esa hora exacta.
 
-## Reto (14:00) — el que más suscriptores trae por vídeo
-- El reto «trampa» con dinero (bocadillo) funcionó: 3 subs y comentarios. Más retos donde la respuesta
-  intuitiva es incorrecta y se puede responder con un número.
-- Antes de la solución pide «escribe SOLO el número» con la cuenta atrás.
-- Prueba esta semana otros tipos (observación, lógica) para comparar el domingo.
+## Reto (14:00): el que más suscriptores trae por vídeo
+- Reto «trampa» con dinero (bocadillo: 3 subs, comentarios). Más retos donde la respuesta intuitiva
+  falla y se responde con un número. Antes de la solución: «escribe SOLO el número» + cuenta atrás.
+- Prueba también observación y lógica (aún sin datos) para comparar el domingo que viene.
 
 ## Economía (19:00)
-- Gana el dinero de famosos y cine (Downey 1.360, Endgame 1.142): más sueldos de famosos,
-  presupuestos y taquillas de estrenos (Avengers: Doomsday y Dune 3 se estrenan el 18-dic).
-- «¿Cuánto gana X de cada euro?» retiene mucho (Mercadona 75 %, Zara 77 %) pero la 2.ª vez difundió la
-  mitad: no repetir la fórmula seguida; como mucho una vez cada 2 semanas y con otro título.
-- Vivienda con datos macro (años de sueldo, Banco de España) no arrancó: evita temas «de informe».
-  Si tocas vivienda, que sea personal y concreta («Lo que te dan por 1.000 € de alquiler en…»).
-- Curiosidades cotidianas con truco (lavadora 37 likes, 9,99 € 34) son las que más likes sacan.
+- Gana el dinero de famosos y cine (Downey, Endgame). Semana del 14-dic = estreno de Avengers:
+  Doomsday y Dune 3 el jueves 18: lunes-jueves, Shorts de presupuestos, sueldos y taquillas de esas sagas
+  (con fuente: Variety, Box Office Mojo…). Luego vuelve a temas cotidianos.
+- Curiosidades cotidianas con truco (lavadora 37 likes, 9,99 € 34) sacan más likes.
+- «¿Cuánto gana X de cada euro?»: retiene mucho pero ya cansa; como mucho 1 vez cada 2 semanas.
+- Evita temas «de informe» (vivienda macro). Si tocas vivienda, personal y concreta.
 
 ## Resumen libro/peli (21:30)
-- Aún no hay ninguno publicado: sin datos. Prioriza obras muy famosas y de actualidad (Dune, Vengadores),
-  alternando libro y peli. Título con el nombre de la obra + promesa («Dune en 90 s, final incluido»).
-- Cierra con pregunta cerrada: «¿Libro o peli? Escribe L o P».
+- Aún ninguno publicado: sin datos. Esta semana, sí o sí: Dune (libro) y Vengadores antes del 18-dic.
+  Título: obra + promesa («Dune en 60 s: lo que debes recordar antes de Dune 3»).
+- Cierra con pregunta cerrada: «¿Libro o peli? Escribe L o P». Sin imágenes de la peli (derechos).
 
 ## Horas
-- Sin datos fiables: los vídeos salieron a deshoras por la Action. No cambiar horas todavía.
+- Sin datos: no ha salido nada a sus horas todavía. No cambiar horas.

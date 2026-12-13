@@ -1,0 +1,29 @@
+# Pasta Clara: en cuanto un push a pasta-clara-media cambia calendario.json, sube lo nuevo
+# (programado a su hora exacta en YouTube si aún no ha llegado). El cron de la rama main queda de red de seguridad.
+name: Pasta Clara - subir al calendario
+on:
+  push:
+    branches: [pasta-clara-media]
+    paths: [calendario.json, publish_youtube.py]
+concurrency:
+  group: pasta-clara-publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            calendario.json
+            publish_youtube.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python publish_youtube.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

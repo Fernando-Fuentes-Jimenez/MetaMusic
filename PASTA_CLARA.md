@@ -7,7 +7,8 @@ Mascota y presentador: «Duro», una moneda de 5 pesetas cascarrabias con bigote
 - Rama `pasta-clara-media` de este repo (Fernando-Fuentes-Jimenez/MetaMusic) = carpeta del proyecto.
 - `engine/`: motor de vídeo (tts.py, render.py, build.py, branding.py). `engine/setup.sh` lo instala en /home/claude.
 - `scripts/*.json`: guiones (escenas → frases con `tts` y `chunks` de subtítulo + `elements` animados). Úsalos como plantilla.
-- `calendario.json`: lo lee cada 15 min la GitHub Action `.github/workflows/pasta-clara-publicar.yml` de la rama main, que ejecuta `publish_youtube.py` y publica cada entrada cuando llega su `fecha` + `hora` (Madrid; sin `hora` → 19:00), con margen de 30 h para recuperar retrasos (si `n8n` no es false; no repite títulos ya subidos).
+- `calendario.json`: en cuanto haces push y cambia, la Action `.github/workflows/pasta-clara-publicar-push.yml` (en esta rama) ejecuta `publish_youtube.py` y sube lo nuevo: si su `fecha` + `hora` (Madrid; sin `hora` → 19:00) aún no ha llegado, lo deja PROGRAMADO en YouTube para esa hora exacta; si ya pasó hace menos de 48 h, lo publica ya. No repite títulos. El cron de la rama main (cada pocas horas) es solo red de seguridad.
+  Consecuencia: haz push del vídeo en cuanto esté y con la hora correcta; no hace falta esperar a nada. Comprueba en la pestaña Actions (`gh api repos/Fernando-Fuentes-Jimenez/MetaMusic/actions/runs?per_page=3`) que la ejecución de tu push sale success.
   Cada entrada: fecha (YYYY-MM-DD), url (raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/<archivo>.mp4), title (≤100 car., acaba en #shorts), description, tags (separados por comas), categoryId "27", y opcional hora ("HH:MM", hora de Madrid).
 - Windsor.ai (conector YouTube, cuenta 118451 = canal Pasta Clara): leer estadísticas y comentarios, responder/moderar, editar título/descr./etiquetas. La subida de vídeos por Windsor está bloqueada (rate limit): NO subir por Windsor, para eso está la GitHub Action.
 
@@ -18,7 +19,8 @@ Mascota y presentador: «Duro», una moneda de 5 pesetas cascarrabias con bigote
 4. Revisar: `ffmpeg -i final.mp4 -vf "fps=1/4,scale=270:-1,tile=6x2" -frames:v 1 sheet.png` y mirar la hoja; nada pisa los subtítulos (y≈1290) ni la zona inferior.
 5. Copiar el mp4 a la raíz de la rama con nombre `AAAA-MM-DD_tema.mp4`, añadir la entrada en calendario.json, commit y push (`git -c push.negotiate=true push`).
 
-## Si falla el acceso al repo (lección del 2-dic-2026)
+## Si falla el acceso al repo (lección del 2-dic-2026; revisado 13-dic-2026)
+- 13-dic: entre el 3 y el 13-dic las tareas no subieron ningún vídeo al calendario (lo más probable: se paraban en add_repo esperando la orden de Fer en un chat que nadie leía). Ahora: si el repo ya está en /home/claude/metamusic o `git push` funciona, NO llames a add_repo. Si de verdad no hay acceso, avisa con PushNotification (no con SendUserMessage: en una tarea programada nadie lo lee).
 - Las tareas programadas llaman a add_repo (MetaMusic, push) LO PRIMERO, antes de hacer el vídeo. Fer lo ha autorizado expresamente.
 - Si se deniega: reintentar una vez. Si sigue fallando, no fabricar nada (el contenedor se borra y el trabajo se pierde), avisar a Fer al momento y terminar.
 - Cuando Fer conteste en el chat de esa tarea (p. ej. «súbelo, es una orden»), volver a llamar a add_repo: con su orden explícita funciona. Entonces clonar, hacer la tarea entera y hacer push.

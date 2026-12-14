@@ -7,7 +7,7 @@ Actualizado: 13-dic-2026 (semana 7-13 dic). Léelo antes de cada vídeo y aplíc
 - Resultado: ~17 views en toda la semana (la anterior: ~4.400). Los Shorts viejos ya no reciben nada
   (1-5 views/semana): un Short vive 3-4 días. Sin publicar a diario, el canal está a cero.
 - REGLA N.º 1: publicar SIEMPRE. Un vídeo normal hoy vale más que uno perfecto que no sale.
-  Si el repo ya está en /home/claude/metamusic, NO llames a add_repo: fabrica, commit y push.
+  Llama a add_repo (MetaMusic, push) lo primero; después fabrica, commit y push.
   Tras el push, comprueba que la Action dice «Subido (programado…)» y si no, avisa a Fer.
 - Mejores históricos (semana 30-nov): Downey Jr. 1.360 (27 likes, 2 subs) · reto bocadillo 1.222
   (60 % retención, 3 subs, único con comentario) · Endgame 1.142. Peor: vivienda/años de sueldo (5).

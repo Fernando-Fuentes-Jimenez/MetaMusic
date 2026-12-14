@@ -19,11 +19,9 @@ Mascota y presentador: «Duro», una moneda de 5 pesetas cascarrabias con bigote
 4. Revisar: `ffmpeg -i final.mp4 -vf "fps=1/4,scale=270:-1,tile=6x2" -frames:v 1 sheet.png` y mirar la hoja; nada pisa los subtítulos (y≈1290) ni la zona inferior.
 5. Copiar el mp4 a la raíz de la rama con nombre `AAAA-MM-DD_tema.mp4`, añadir la entrada en calendario.json, commit y push (`git -c push.negotiate=true push`).
 
-## Si falla el acceso al repo (lección del 2-dic-2026; revisado 13-dic-2026)
-- 13-dic: entre el 3 y el 13-dic las tareas no subieron ningún vídeo al calendario (lo más probable: se paraban en add_repo esperando la orden de Fer en un chat que nadie leía). Ahora: si el repo ya está en /home/claude/metamusic o `git push` funciona, NO llames a add_repo. Si de verdad no hay acceso, avisa con PushNotification (no con SendUserMessage: en una tarea programada nadie lo lee).
-- Las tareas programadas llaman a add_repo (MetaMusic, push) LO PRIMERO, antes de hacer el vídeo. Fer lo ha autorizado expresamente.
-- Si se deniega: reintentar una vez. Si sigue fallando, no fabricar nada (el contenedor se borra y el trabajo se pierde), avisar a Fer al momento y terminar.
-- Cuando Fer conteste en el chat de esa tarea (p. ej. «súbelo, es una orden»), volver a llamar a add_repo: con su orden explícita funciona. Entonces clonar, hacer la tarea entera y hacer push.
+## Acceso al repo (revisado y probado el 14-dic-2026)
+- Toda tarea programada llama a add_repo (owner Fernando-Fuentes-Jimenez, repo MetaMusic, push) LO PRIMERO. Fer lo ha autorizado expresamente. Probado desde una tarea programada: el push funciona.
+- Si falla: reintentar una vez. Si sigue sin acceso, no fabricar nada, avisar a Fer con PushNotification y terminar.
 - Si el push da 403 con el repo ya añadido: llamar otra vez a add_repo y repetir el push una vez.
 
 ## Elementos del motor

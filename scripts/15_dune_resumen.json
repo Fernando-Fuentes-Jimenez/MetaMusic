@@ -1,0 +1,349 @@
+{
+ "tag": "ALERTA SPOILER",
+ "accent": "#ffb703",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "Dune en un minuto, para llegar al estreno sin perderte. Alerta, spoiler: cuento el final.",
+     "chunks": [
+      "Dune en 1 minuto",
+      "antes del estreno",
+      "ALERTA SPOILER",
+      "cuento el final"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🏜️",
+     "at": 0,
+     "y": 520,
+     "size": 260
+    },
+    {
+     "type": "stamp",
+     "text": "SPOILER",
+     "at": 0,
+     "x": 540,
+     "y": 950,
+     "size": 110,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 2.8
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Un futuro lejano. El Emperador entrega a la familia Atreides el planeta Arrakis, un desierto.",
+     "chunks": [
+      "Un futuro lejano",
+      "El Emperador da a los Atreides",
+      "Arrakis: un desierto"
+     ]
+    },
+    {
+     "tts": "Es el único sitio donde existe la especia, lo más valioso del universo. Sin ella no hay viajes espaciales.",
+     "chunks": [
+      "Allí está la especia",
+      "lo más valioso del universo",
+      "Sin ella no se viaja"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🪐",
+     "at": 0,
+     "y": 520,
+     "size": 280
+    },
+    {
+     "type": "text",
+     "text": "ARRAKIS",
+     "at": 0,
+     "y": 820,
+     "size": 130,
+     "color": "ACC",
+     "delay": 2.5
+    },
+    {
+     "type": "stamp",
+     "text": "LA ESPECIA",
+     "at": 1,
+     "x": 540,
+     "y": 1030,
+     "size": 76,
+     "color": "ACC",
+     "rot": -7,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Pero es una trampa. Sus enemigos, los Harkonnen, atacan con ayuda del Emperador.",
+     "chunks": [
+      "Era una trampa",
+      "Los Harkonnen atacan",
+      "con ayuda del Emperador"
+     ]
+    },
+    {
+     "tts": "El duque Leto muere. Su hijo Paul y la madre, Jessica, huyen al desierto.",
+     "chunks": [
+      "El duque Leto muere",
+      "Su hijo Paul y Jessica",
+      "huyen al desierto"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🗡️",
+     "at": 0,
+     "y": 500,
+     "size": 240
+    },
+    {
+     "type": "stamp",
+     "text": "TRAMPA",
+     "at": 0,
+     "x": 540,
+     "y": 800,
+     "size": 100,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 0.5
+    },
+    {
+     "type": "text",
+     "text": "Paul + Jessica",
+     "at": 1,
+     "y": 1030,
+     "size": 90,
+     "color": "ACC",
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Allí los acogen los Fremen, el pueblo del desierto, que montan gusanos de arena gigantes.",
+     "chunks": [
+      "Los acogen los Fremen",
+      "el pueblo del desierto",
+      "Montan gusanos gigantes"
+     ]
+    },
+    {
+     "tts": "Paul se enamora de Chani, empieza a ver el futuro y muchos creen que es el mesías que esperaban.",
+     "chunks": [
+      "Paul se enamora de Chani",
+      "Empieza a ver el futuro",
+      "Creen que es el mesías"
+     ]
+    },
+    {
+     "tts": "Él ve que eso puede desatar una guerra santa en su nombre, y le aterra.",
+     "chunks": [
+      "Ve venir una guerra santa",
+      "en su nombre",
+      "y le aterra"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🏕️",
+     "at": 0,
+     "y": 500,
+     "size": 240,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "👁️",
+     "at": 1,
+     "y": 500,
+     "size": 240,
+     "delay": 1.5
+    },
+    {
+     "type": "text",
+     "text": "¿MESÍAS?",
+     "at": 1,
+     "y": 800,
+     "size": 130,
+     "color": "ACC",
+     "delay": 3.0
+    },
+    {
+     "type": "stamp",
+     "text": "GUERRA SANTA",
+     "at": 2,
+     "x": 540,
+     "y": 1030,
+     "size": 76,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 0.8
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Pasan dos años. Jessica da a luz a Alia, una niña con poderes. Y Paul y Chani tienen un hijo, que muere en un ataque del Emperador.",
+     "chunks": [
+      "Pasan dos años",
+      "Nace Alia, hermana de Paul",
+      "Paul y Chani tienen un hijo",
+      "que muere en un ataque"
+     ]
+    },
+    {
+     "tts": "La propia Alia acaba con el barón Harkonnen.",
+     "chunks": [
+      "Alia acaba",
+      "con el barón Harkonnen"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "⏳",
+     "at": 0,
+     "y": 500,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "2 AÑOS DESPUÉS",
+     "at": 0,
+     "y": 800,
+     "size": 100,
+     "color": "ACC",
+     "delay": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "ADIÓS, BARÓN",
+     "at": 1,
+     "x": 540,
+     "y": 1030,
+     "size": 76,
+     "color": "ACC",
+     "rot": -7,
+     "delay": 0.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Al final lidera a los Fremen contra el Emperador, derrota a los Harkonnen y amenaza con destruir la especia.",
+     "chunks": [
+      "Lidera a los Fremen",
+      "Derrota a los Harkonnen",
+      "y amenaza con",
+      "destruir la especia"
+     ]
+    },
+    {
+     "tts": "Vence en duelo a Feyd-Rautha, obliga al Emperador a ceder y pide casarse con su hija, la princesa Irulan, para quedarse el trono.",
+     "chunks": [
+      "Gana el duelo a Feyd-Rautha",
+      "El Emperador cede",
+      "Se casará con la princesa Irulan",
+      "y se queda el trono"
+     ]
+    },
+    {
+     "tts": "En la película, Chani se marcha dolida. En el libro, se queda a su lado.",
+     "chunks": [
+      "En la peli, Chani se va",
+      "En el libro, se queda"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "⚔️",
+     "at": 0,
+     "y": 480,
+     "size": 240,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "👑",
+     "at": 1,
+     "y": 480,
+     "size": 260,
+     "delay": 2.5
+    },
+    {
+     "type": "text",
+     "text": "Paul, emperador",
+     "at": 1,
+     "y": 800,
+     "size": 100,
+     "color": "ACC",
+     "delay": 4.0
+    },
+    {
+     "type": "stamp",
+     "text": "PELI ≠ LIBRO",
+     "at": 2,
+     "x": 540,
+     "y": 1030,
+     "size": 76,
+     "color": "ACC",
+     "rot": -7,
+     "delay": 0.3
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Y la guerra santa empieza. ¿Paul es un héroe o un villano? Escribe H o V.",
+     "chunks": [
+      "Y la guerra santa empieza",
+      "¿Paul: héroe o villano?",
+      "Escribe H o V"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "⚖️",
+     "at": 0,
+     "y": 500,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¿H o V?",
+     "at": 0,
+     "y": 900,
+     "size": 170,
+     "color": "ACC",
+     "delay": 1.5
+    }
+   ]
+  }
+ ]
+}

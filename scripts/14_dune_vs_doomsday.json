@@ -1,0 +1,241 @@
+{
+ "tag": "CINE",
+ "accent": "#ff4d6d",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "El viernes se estrenan el mismo día Vengadores: Doomsday y Dune tres. Uno puede ingresar cuatro veces más que el otro.",
+     "chunks": [
+      "Este viernes, el mismo día:",
+      "Vengadores: Doomsday",
+      "y Dune 3",
+      "Uno puede ganar 4 veces más"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🎬",
+     "at": 0,
+     "y": 480,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "18 DIC",
+     "at": 0,
+     "y": 800,
+     "size": 170,
+     "color": "ACC",
+     "delay": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "x4",
+     "at": 0,
+     "x": 540,
+     "y": 1030,
+     "size": 110,
+     "color": "#ffd34d",
+     "rot": -7,
+     "delay": 4.0
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Según las previsiones que recoge The Hollywood Reporter, Doomsday abriría con unos cuatrocientos millones de dólares en Estados Unidos.",
+     "chunks": [
+      "Previsión (The Hollywood Reporter):",
+      "Doomsday abriría",
+      "con unos 400 millones $",
+      "en EE. UU. y Canadá"
+     ]
+    },
+    {
+     "tts": "Y Dune tres, con unos cien.",
+     "chunks": [
+      "Dune 3:",
+      "unos 100 millones $"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "bars",
+     "at": 0,
+     "y": 520,
+     "gap": 220,
+     "items": [
+      {
+       "label": "Doomsday",
+       "text": "~400 M$",
+       "frac": 1.0,
+       "at": 0,
+       "delay": 2.5
+      },
+      {
+       "label": "Dune 3",
+       "text": "~100 M$",
+       "frac": 0.25,
+       "at": 1,
+       "delay": 0.2,
+       "color": "#ffd34d"
+      }
+     ]
+    },
+    {
+     "type": "footer",
+     "text": "Previsiones del estreno en EE. UU. y Canadá (The Hollywood Reporter, dic. 2026)",
+     "at": 0,
+     "y": 1140
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Si acierta, Doomsday superaría el récord de estreno de Endgame: trescientos cincuenta y siete millones.",
+     "chunks": [
+      "Si acierta, superaría",
+      "el estreno récord de Endgame:",
+      "357 millones $"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Récord de Endgame",
+     "at": 0,
+     "y": 480,
+     "size": 64,
+     "color": "#c9d2ff"
+    },
+    {
+     "type": "count",
+     "at": 0,
+     "delay": 1.0,
+     "to": 357,
+     "suffix": " M$",
+     "y": 680,
+     "size": 170,
+     "color": "#ffd34d"
+    },
+    {
+     "type": "emoji",
+     "ch": "🏆",
+     "at": 0,
+     "y": 930,
+     "size": 200,
+     "delay": 1.5
+    },
+    {
+     "type": "footer",
+     "text": "Fuente del récord: Box Office Mojo",
+     "at": 0,
+     "y": 1140
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Pero no des a Dune por perdida. La segunda costó ciento noventa millones y recaudó unos setecientos quince en todo el mundo.",
+     "chunks": [
+      "No des a Dune por perdida",
+      "La 2.ª costó 190 millones $",
+      "y recaudó unos 715",
+      "en todo el mundo"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Dune: Parte Dos",
+     "at": 0,
+     "y": 420,
+     "size": 70,
+     "color": "#c9d2ff"
+    },
+    {
+     "type": "text",
+     "text": "Coste",
+     "at": 0,
+     "y": 560,
+     "size": 56,
+     "color": "#ffffff",
+     "delay": 1.5
+    },
+    {
+     "type": "count",
+     "at": 0,
+     "delay": 1.5,
+     "to": 190,
+     "suffix": " M$",
+     "y": 700,
+     "size": 130
+    },
+    {
+     "type": "text",
+     "text": "Taquilla",
+     "at": 0,
+     "y": 850,
+     "size": 56,
+     "color": "#ffffff",
+     "delay": 3.5
+    },
+    {
+     "type": "count",
+     "at": 0,
+     "delay": 3.5,
+     "to": 715,
+     "suffix": " M$",
+     "y": 1000,
+     "size": 150,
+     "color": "ACC"
+    },
+    {
+     "type": "footer",
+     "text": "Fuente: The Numbers / Box Office Mojo",
+     "at": 0,
+     "y": 1140
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "¿Cuál vas a ver primero? Escribe A de Vengadores, o D de Dune.",
+     "chunks": [
+      "¿Cuál ves primero?",
+      "A = Vengadores",
+      "D = Dune"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🍿",
+     "at": 0,
+     "y": 480,
+     "size": 220
+    },
+    {
+     "type": "text",
+     "text": "¿A o D?",
+     "at": 0,
+     "y": 880,
+     "size": 170,
+     "color": "ACC",
+     "delay": 0.3
+    }
+   ]
+  }
+ ]
+}

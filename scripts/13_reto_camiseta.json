@@ -1,0 +1,229 @@
+{
+ "tag": "RETO",
+ "accent": "#4cc9f0",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "La trampa de las rebajas. Casi parece demasiado fácil.",
+     "chunks": [
+      "La trampa de las rebajas",
+      "¿Demasiado fácil?"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🛍️",
+     "at": 0,
+     "y": 560,
+     "size": 280
+    },
+    {
+     "type": "stamp",
+     "text": "¡OJO!",
+     "at": 0,
+     "x": 540,
+     "y": 950,
+     "size": 100,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 1.2
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Una camiseta cuesta veinte euros.",
+     "chunks": [
+      "Camiseta: 20 €"
+     ]
+    },
+    {
+     "tts": "La tienda le sube el precio un cincuenta por ciento.",
+     "chunks": [
+      "Primero sube",
+      "un 50 %"
+     ]
+    },
+    {
+     "tts": "Y después la rebaja un cincuenta por ciento. ¿Cuánto cuesta ahora?",
+     "chunks": [
+      "Luego baja",
+      "un 50 %",
+      "¿Cuánto cuesta AHORA?"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "👕",
+     "at": 0,
+     "y": 470,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "20 €",
+     "at": 0,
+     "y": 720,
+     "size": 130,
+     "color": "ACC",
+     "delay": 0.5
+    },
+    {
+     "type": "text",
+     "text": "+50 %",
+     "at": 1,
+     "y": 880,
+     "size": 120,
+     "color": "#36d399"
+    },
+    {
+     "type": "text",
+     "text": "-50 %",
+     "at": 2,
+     "y": 1030,
+     "size": 120,
+     "color": "#ff5f5f"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Escribe solo el número en comentarios. Cinco segundos.",
+     "chunks": [
+      "Escribe SOLO el número",
+      "en comentarios"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Escribe SOLO el número",
+     "at": 0,
+     "y": 380,
+     "size": 68,
+     "color": "#ffffff"
+    },
+    {
+     "type": "countdown",
+     "after": 0,
+     "delay": 0.2,
+     "n": 5,
+     "y": 720,
+     "r": 230,
+     "color": "ACC"
+    }
+   ],
+   "tail": 5.8
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Si has puesto veinte euros, has caído.",
+     "chunks": [
+      "¿Has puesto 20 €?",
+      "Has caído"
+     ]
+    },
+    {
+     "tts": "Al subir un cincuenta por ciento, la camiseta pasa a treinta euros.",
+     "chunks": [
+      "Sube un 50 %:",
+      "30 €"
+     ]
+    },
+    {
+     "tts": "Y la rebaja se calcula sobre treinta, no sobre veinte. La mitad de treinta son quince.",
+     "chunks": [
+      "La rebaja es sobre 30",
+      "no sobre 20",
+      "La mitad: 15 €"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "20 € NO",
+     "at": 0,
+     "x": 540,
+     "y": 480,
+     "size": 100,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "out": 1
+    },
+    {
+     "type": "text",
+     "text": "20 € → 30 €",
+     "at": 1,
+     "y": 560,
+     "size": 110,
+     "color": "#36d399"
+    },
+    {
+     "type": "text",
+     "text": "30 € → 15 €",
+     "at": 2,
+     "y": 780,
+     "size": 110,
+     "color": "ACC"
+    },
+    {
+     "type": "stamp",
+     "text": "15 €",
+     "at": 2,
+     "x": 540,
+     "y": 1030,
+     "size": 130,
+     "color": "#ffd34d",
+     "rot": -7,
+     "delay": 3.0
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Subir y bajar el mismo porcentaje no te deja igual: pierdes. ¿Lo habías sacado? Escribe sí o no.",
+     "chunks": [
+      "Mismo % arriba y abajo",
+      "NO te deja igual",
+      "¿Lo sacaste?",
+      "Escribe SÍ o NO"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🧠",
+     "at": 0,
+     "y": 520,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¿SÍ o NO?",
+     "at": 0,
+     "y": 900,
+     "size": 140,
+     "color": "ACC",
+     "delay": 2.5
+    },
+    {
+     "type": "confetti",
+     "at": 0,
+     "delay": 0.2
+    }
+   ]
+  }
+ ]
+}

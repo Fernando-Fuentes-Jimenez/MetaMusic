@@ -113,6 +113,39 @@
    "categoryId": "27",
    "n8n": true,
    "formato": "reto"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "15:48",
+   "formato": "reto",
+   "url": "https://raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/2026-12-14_reto_camiseta.mp4",
+   "title": "Sube un 50 % y baja un 50 %: ¿cuánto cuesta? 👕 #shorts",
+   "description": "Una camiseta de 20 € sube un 50 % y luego baja un 50 %. ¿Cuánto cuesta ahora? Tienes 5 segundos.\n\n¿Lo habías sacado? Escribe SÍ o NO 👇\n\n#reto #acertijo #rebajas #matematicas\n\nPasta Clara: el dinero detrás de todo, retos y resúmenes. Nuevos vídeos cada día.",
+   "tags": "reto,acertijo,rebajas,porcentajes,reto matemático,pasta clara",
+   "categoryId": "24",
+   "n8n": true
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "19:00",
+   "formato": "economia",
+   "url": "https://raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/2026-12-14_dune_vs_doomsday_taquilla.mp4",
+   "title": "Vengadores vs Dune 3: uno puede ganar 4 veces más 💰 #shorts",
+   "description": "El 18 de diciembre se estrenan a la vez Vengadores: Doomsday y Dune: Parte Tres. Previsiones de estreno en EE. UU. y Canadá: unos 400 millones de dólares frente a unos 100. Son estimaciones, no cifras reales.\n\n¿A o D? 👇\n\nFuentes: The Hollywood Reporter (previsiones, dic. 2026), Box Office Mojo (Endgame), The Numbers (Dune: Parte Dos).\n\n#dune #vengadores #doomsday #taquilla #cine\n\nPasta Clara: el dinero detrás de todo, retos y resúmenes. Nuevos vídeos cada día.",
+   "tags": "vengadores doomsday,dune parte tres,dunesday,taquilla,dinero del cine,pasta clara",
+   "categoryId": "27",
+   "n8n": true
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "21:30",
+   "formato": "resumen",
+   "url": "https://raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/2026-12-14_dune_resumen.mp4",
+   "title": "Dune en 1 minuto: recuerda esto antes de Dune 3 🏜️ #shorts",
+   "description": "⚠️ ALERTA SPOILER: la historia de la novela Dune (Frank Herbert, 1965), final incluido, contada con nuestras palabras.\n\n¿Paul es héroe o villano? Escribe H o V 👇\n\n#dune #dune3 #libros #cine #resumen\n\nPasta Clara: el dinero detrás de todo, retos y resúmenes. Nuevos vídeos cada día.",
+   "tags": "dune,resumen dune,dune 3,frank herbert,libros,alerta spoiler,pasta clara",
+   "categoryId": "24",
+   "n8n": true
   }
  ]
 }

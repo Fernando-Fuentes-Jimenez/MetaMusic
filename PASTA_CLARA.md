@@ -19,10 +19,14 @@ Mascota y presentador: «Duro», una moneda de 5 pesetas cascarrabias con bigote
 4. Revisar: `ffmpeg -i final.mp4 -vf "fps=1/4,scale=270:-1,tile=6x2" -frames:v 1 sheet.png` y mirar la hoja; nada pisa los subtítulos (y≈1290) ni la zona inferior.
 5. Copiar el mp4 a la raíz de la rama con nombre `AAAA-MM-DD_tema.mp4`, añadir la entrada en calendario.json, commit y push (`git -c push.negotiate=true push`).
 
-## Acceso al repo (revisado y probado el 14-dic-2026)
-- Toda tarea programada llama a add_repo (owner Fernando-Fuentes-Jimenez, repo MetaMusic, push) LO PRIMERO. Fer lo ha autorizado expresamente. Probado desde una tarea programada: el push funciona.
-- Si falla: reintentar una vez. Si sigue sin acceso, no fabricar nada, avisar a Fer con PushNotification y terminar.
-- Si el push da 403 con el repo ya añadido: llamar otra vez a add_repo y repetir el push una vez.
+## Acceso al repo (revisado el 17-dic-2026)
+- El repo suele venir YA conectado en /home/claude/metamusic, y `add_repo` a veces no existe en la sesión. Que no exista NO es un fallo: prueba primero con `git fetch origin pasta-clara-media` y `git push --dry-run`.
+- Solo si eso falla por falta de acceso, llama a add_repo (si está disponible; Fer lo ha autorizado) y reintenta una vez. Si sigue sin acceso, avisa a Fer con el error y termina.
+
+## Vídeos extra y vigilante (17-dic-2026)
+- Los formatos `reto-extra`, `economia-extra` y `resumen-extra` son recuperaciones: NO cuentan como el vídeo del día. El diario se hace igual.
+- La tarea «Pasta Clara · vigilante» comprueba tres veces al día que el Short de cada hora ha salido y, si falta, lo fabrica y lo sube.
+- Resúmenes: solo obras de dominio público (clásicos), contadas con nuestras palabras.
 
 ## Elementos del motor
 - `countdown` (2-dic-2026): cuenta atrás N..1 con anillo y tic-tac. Campos: `after` (índice de frase: arranca al acabar esa frase), `delay`, `n` (5), `y`, `r`, `color`. Dale a la escena `"tail"` ≥ n + 0,6 s. Ejemplo: `scripts/12_reto_bocadillo.json`.

@@ -1,0 +1,238 @@
+{
+ "tag": "RETO",
+ "accent": "#ff5fa2",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "Cien ayudantes, cien juguetes. ¿Cuántos minutos? Tu cabeza te va a engañar.",
+     "chunks": [
+      "100 ayudantes",
+      "100 juguetes",
+      "¿Cuántos minutos?",
+      "Tu cabeza te engaña"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🧸",
+     "at": 0,
+     "y": 520,
+     "size": 280
+    },
+    {
+     "type": "text",
+     "text": "¿CUÁNTOS MINUTOS?",
+     "at": 0,
+     "y": 860,
+     "size": 92,
+     "color": "ACC",
+     "delay": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "¡OJO!",
+     "at": 0,
+     "x": 540,
+     "y": 1030,
+     "size": 90,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 3.2
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "En un taller de Navidad, cinco ayudantes hacen cinco juguetes en cinco minutos.",
+     "chunks": [
+      "5 ayudantes",
+      "5 juguetes",
+      "5 minutos"
+     ]
+    },
+    {
+     "tts": "¿Cuánto tardan cien ayudantes en hacer cien juguetes?",
+     "chunks": [
+      "¿Y 100 ayudantes",
+      "en hacer 100 juguetes?"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🎁",
+     "at": 0,
+     "y": 430,
+     "size": 200
+    },
+    {
+     "type": "text",
+     "text": "5 → 5 → 5 min",
+     "at": 0,
+     "y": 720,
+     "size": 110,
+     "color": "#ffffff",
+     "delay": 1.5
+    },
+    {
+     "type": "text",
+     "text": "100 → 100 → ¿?",
+     "at": 1,
+     "y": 920,
+     "size": 110,
+     "color": "ACC",
+     "delay": 0.4
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Escribe solo el número en comentarios. Cinco segundos.",
+     "chunks": [
+      "Escribe SOLO el número",
+      "en comentarios"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "100 → 100 → ¿? min",
+     "at": 0,
+     "y": 390,
+     "size": 84,
+     "color": "#ffffff"
+    },
+    {
+     "type": "countdown",
+     "after": 0,
+     "delay": 0.2,
+     "n": 5,
+     "y": 740,
+     "r": 230,
+     "color": "ACC"
+    }
+   ],
+   "tail": 5.8
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Si has dicho cien, has caído de cabeza.",
+     "chunks": [
+      "¿Has dicho 100?",
+      "Has caído"
+     ]
+    },
+    {
+     "tts": "Cada ayudante hace un juguete en cinco minutos.",
+     "chunks": [
+      "Cada ayudante:",
+      "1 juguete en 5 min"
+     ]
+    },
+    {
+     "tts": "Cien ayudantes trabajando a la vez hacen cien juguetes, también en cinco minutos.",
+     "chunks": [
+      "100 a la vez:",
+      "100 juguetes",
+      "en 5 minutos"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "100 NO",
+     "at": 0,
+     "x": 540,
+     "y": 480,
+     "size": 110,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 0.6,
+     "out": 1
+    },
+    {
+     "type": "text",
+     "text": "1 → 1 juguete",
+     "at": 1,
+     "y": 560,
+     "size": 100,
+     "color": "#ffffff"
+    },
+    {
+     "type": "text",
+     "text": "en 5 min",
+     "at": 1,
+     "y": 700,
+     "size": 100,
+     "color": "#ffd34d",
+     "delay": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "5 MINUTOS",
+     "at": 2,
+     "x": 540,
+     "y": 980,
+     "size": 120,
+     "color": "#36d399",
+     "rot": -7,
+     "delay": 2.6
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Más gente, más juguetes, mismo tiempo. ¿Caíste? Escribe sí o no, sin mentir a Duro.",
+     "chunks": [
+      "Más gente, más juguetes",
+      "MISMO tiempo",
+      "¿Caíste?",
+      "Escribe SÍ o NO"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🧠",
+     "at": 0,
+     "y": 520,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¿CAÍSTE?",
+     "at": 0,
+     "y": 800,
+     "size": 130,
+     "color": "ACC",
+     "delay": 2.4
+    },
+    {
+     "type": "text",
+     "text": "SÍ o NO",
+     "at": 0,
+     "y": 990,
+     "size": 130,
+     "color": "#ffffff",
+     "delay": 3.2
+    },
+    {
+     "type": "confetti",
+     "at": 0,
+     "delay": 0.2
+    }
+   ]
+  }
+ ]
+}

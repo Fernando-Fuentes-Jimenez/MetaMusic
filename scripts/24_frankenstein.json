@@ -1,0 +1,290 @@
+{
+ "tag": "ALERTA SPOILER",
+ "accent": "#8ac926",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "Frankenstein no es el monstruo. Es el que lo creó. Alerta, spoiler: cuento el final.",
+     "chunks": [
+      "Frankenstein",
+      "NO es el monstruo",
+      "Es quien lo creó",
+      "ALERTA SPOILER"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "⚡",
+     "at": 0,
+     "y": 520,
+     "size": 270
+    },
+    {
+     "type": "stamp",
+     "text": "SPOILER",
+     "at": 0,
+     "x": 540,
+     "y": 950,
+     "size": 110,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 3.6
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "La novela es de Mary Shelley, de mil ochocientos dieciocho.",
+     "chunks": [
+      "Mary Shelley, 1818"
+     ]
+    },
+    {
+     "tts": "Víctor Frankenstein, un estudiante brillante, consigue dar vida a una criatura. Y al verla, huye horrorizado.",
+     "chunks": [
+      "Víctor, estudiante brillante",
+      "da vida a una criatura",
+      "Y huye horrorizado"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "📖",
+     "at": 0,
+     "y": 470,
+     "size": 230,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "🧪",
+     "at": 1,
+     "y": 470,
+     "size": 230
+    },
+    {
+     "type": "text",
+     "text": "1818",
+     "at": 0,
+     "y": 780,
+     "size": 150,
+     "color": "ACC"
+    },
+    {
+     "type": "stamp",
+     "text": "HUYE",
+     "at": 1,
+     "x": 540,
+     "y": 1010,
+     "size": 110,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 4.2
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "La criatura, sola, aprende a hablar y a leer espiando a una familia. Solo quiere compañía.",
+     "chunks": [
+      "La criatura, sola",
+      "aprende a hablar y leer",
+      "Solo quiere compañía"
+     ]
+    },
+    {
+     "tts": "Pero todos la rechazan por su aspecto. Y su tristeza se vuelve rabia.",
+     "chunks": [
+      "Todos la rechazan",
+      "Su tristeza…",
+      "se vuelve rabia"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "📚",
+     "at": 0,
+     "y": 470,
+     "size": 230,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "💔",
+     "at": 1,
+     "y": 470,
+     "size": 230
+    },
+    {
+     "type": "text",
+     "text": "SOLEDAD",
+     "at": 0,
+     "y": 800,
+     "size": 130,
+     "color": "ACC",
+     "delay": 1
+    },
+    {
+     "type": "text",
+     "text": "RABIA",
+     "at": 1,
+     "y": 990,
+     "size": 140,
+     "color": "#ff5f5f",
+     "delay": 3
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Mata al hermano pequeño de Víctor, y le pide una cosa: una compañera como ella.",
+     "chunks": [
+      "Mata al hermano de Víctor",
+      "y le pide",
+      "una compañera"
+     ]
+    },
+    {
+     "tts": "Víctor acepta, pero se arrepiente y la destruye. La venganza es terrible: mueren su mejor amigo y su esposa.",
+     "chunks": [
+      "Víctor acepta…",
+      "y luego la destruye",
+      "La venganza:",
+      "su amigo y su esposa"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🤝",
+     "at": 0,
+     "y": 470,
+     "size": 230,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "🥀",
+     "at": 1,
+     "y": 470,
+     "size": 230
+    },
+    {
+     "type": "text",
+     "text": "UNA COMPAÑERA",
+     "at": 0,
+     "y": 780,
+     "size": 100,
+     "color": "ACC",
+     "delay": 2.5
+    },
+    {
+     "type": "stamp",
+     "text": "VENGANZA",
+     "at": 1,
+     "x": 540,
+     "y": 1010,
+     "size": 110,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 3.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Víctor la persigue hasta el Ártico y muere en un barco, agotado.",
+     "chunks": [
+      "La persigue al Ártico",
+      "y muere en un barco"
+     ]
+    },
+    {
+     "tts": "La criatura llora junto a su creador, y desaparece entre el hielo.",
+     "chunks": [
+      "La criatura llora",
+      "junto a su creador",
+      "y se pierde en el hielo"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🚢",
+     "at": 0,
+     "y": 470,
+     "size": 230,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "🧊",
+     "at": 1,
+     "y": 470,
+     "size": 230
+    },
+    {
+     "type": "text",
+     "text": "EL ÁRTICO",
+     "at": 0,
+     "y": 800,
+     "size": 130,
+     "color": "#ffffff",
+     "delay": 0.8
+    },
+    {
+     "type": "text",
+     "text": "FIN",
+     "at": 1,
+     "y": 1000,
+     "size": 150,
+     "color": "ACC",
+     "delay": 2.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Entonces, ¿quién es el monstruo? Escribe V de Víctor o C de criatura.",
+     "chunks": [
+      "¿Quién es el monstruo?",
+      "V de Víctor",
+      "o C de criatura"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "⚖",
+     "at": 0,
+     "y": 490,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¿V o C?",
+     "at": 0,
+     "y": 890,
+     "size": 180,
+     "color": "ACC",
+     "delay": 1.5
+    }
+   ]
+  }
+ ]
+}

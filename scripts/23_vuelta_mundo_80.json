@@ -1,0 +1,328 @@
+{
+ "tag": "ALERTA SPOILER",
+ "accent": "#4cc9f0",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "Apostó media fortuna a dar la vuelta al mundo, y casi la pierde por no mirar el calendario. Alerta, spoiler.",
+     "chunks": [
+      "Apostó media fortuna",
+      "a dar la vuelta al mundo",
+      "y casi la pierde",
+      "ALERTA SPOILER"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🌍",
+     "at": 0,
+     "y": 520,
+     "size": 280
+    },
+    {
+     "type": "stamp",
+     "text": "SPOILER",
+     "at": 0,
+     "x": 540,
+     "y": 950,
+     "size": 110,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 4.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "La vuelta al mundo en ochenta días, de Julio Verne, mil ochocientos setenta y dos.",
+     "chunks": [
+      "La vuelta al mundo",
+      "en 80 días",
+      "Julio Verne, 1872"
+     ]
+    },
+    {
+     "tts": "Phileas Fogg, un inglés rico y puntualísimo, apuesta veinte mil libras a que lo consigue.",
+     "chunks": [
+      "Phileas Fogg: rico",
+      "y puntualísimo",
+      "Apuesta 20.000 libras"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "📖",
+     "at": 0,
+     "y": 470,
+     "size": 230,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "🎩",
+     "at": 1,
+     "y": 470,
+     "size": 230
+    },
+    {
+     "type": "text",
+     "text": "80 DÍAS",
+     "at": 0,
+     "y": 770,
+     "size": 140,
+     "color": "ACC"
+    },
+    {
+     "type": "text",
+     "text": "20.000 libras",
+     "at": 1,
+     "y": 960,
+     "size": 110,
+     "color": "#ffd34d",
+     "delay": 2.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Sale de Londres con su criado, Passepartout. Barcos, trenes y hasta un elefante.",
+     "chunks": [
+      "Sale con Passepartout",
+      "Barcos, trenes…",
+      "¡y un elefante!"
+     ]
+    },
+    {
+     "tts": "En la India salvan la vida a una joven viuda, Aouda, que sigue el viaje con ellos.",
+     "chunks": [
+      "En la India salvan",
+      "a la joven Aouda",
+      "que viaja con ellos"
+     ]
+    },
+    {
+     "tts": "Y los persigue el detective Fix, que confunde a Fogg con un ladrón de bancos.",
+     "chunks": [
+      "Los persigue Fix",
+      "Cree que Fogg",
+      "robó un banco"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🐘",
+     "at": 0,
+     "y": 470,
+     "size": 240,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "🚂",
+     "at": 1,
+     "y": 470,
+     "size": 240,
+     "out": 2
+    },
+    {
+     "type": "emoji",
+     "ch": "🔎",
+     "at": 2,
+     "y": 470,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "INDIA",
+     "at": 1,
+     "y": 770,
+     "size": 120,
+     "color": "ACC",
+     "delay": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "¿LADRÓN?",
+     "at": 2,
+     "x": 540,
+     "y": 1000,
+     "size": 100,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 1.8
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Al llegar a Inglaterra, Fix lo detiene por error. Pierde unas horas, y cree que ha perdido la apuesta.",
+     "chunks": [
+      "Fix lo detiene por error",
+      "Pierde unas horas",
+      "y cree que la apuesta"
+     ]
+    },
+    {
+     "tts": "Arruinado, Aouda le pide matrimonio. Y él dice que sí.",
+     "chunks": [
+      "Está arruinado",
+      "Aouda le pide casarse",
+      "Y él dice que SÍ"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "⏰",
+     "at": 0,
+     "y": 470,
+     "size": 240,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "💍",
+     "at": 1,
+     "y": 470,
+     "size": 240
+    },
+    {
+     "type": "stamp",
+     "text": "¿TODO PERDIDO?",
+     "at": 0,
+     "x": 540,
+     "y": 820,
+     "size": 90,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 3,
+     "out": 1
+    },
+    {
+     "type": "text",
+     "text": "¡SÍ, QUIERO!",
+     "at": 1,
+     "y": 860,
+     "size": 120,
+     "color": "#ffd34d",
+     "delay": 2.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Pero al viajar siempre hacia el este habían ganado un día sin saberlo. ¡Aún es sábado!",
+     "chunks": [
+      "Viajando hacia el este…",
+      "¡ganaron un día!",
+      "Aún está a tiempo"
+     ]
+    },
+    {
+     "tts": "Llega al club en el último momento y gana. Pero en el viaje se había gastado casi diecinueve mil libras.",
+     "chunks": [
+      "Llega justo y GANA",
+      "Pero gastó casi",
+      "19.000 libras"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🌅",
+     "at": 0,
+     "y": 470,
+     "size": 240,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "🏆",
+     "at": 1,
+     "y": 470,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "+1 DÍA",
+     "at": 0,
+     "y": 770,
+     "size": 150,
+     "color": "ACC",
+     "delay": 1.5
+    },
+    {
+     "type": "text",
+     "text": "Gana: 20.000",
+     "at": 1,
+     "y": 920,
+     "size": 90,
+     "color": "#36d399",
+     "delay": 0.8
+    },
+    {
+     "type": "text",
+     "text": "Gastó: casi 19.000",
+     "at": 1,
+     "y": 1060,
+     "size": 90,
+     "color": "#ff8a8a",
+     "delay": 3.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Dinero, casi nada. Pero volvió con amor. ¿Le salió rentable? Escribe sí o no.",
+     "chunks": [
+      "Dinero: casi nada",
+      "Pero volvió con amor",
+      "¿Le salió rentable?",
+      "Escribe SÍ o NO"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "❤",
+     "at": 0,
+     "y": 490,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¿RENTABLE?",
+     "at": 0,
+     "y": 800,
+     "size": 120,
+     "color": "ACC",
+     "delay": 2.2
+    },
+    {
+     "type": "text",
+     "text": "SÍ o NO",
+     "at": 0,
+     "y": 980,
+     "size": 130,
+     "color": "#ffffff",
+     "delay": 3.4
+    }
+   ]
+  }
+ ]
+}

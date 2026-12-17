@@ -179,6 +179,72 @@
    "tags": "cuento de navidad,dickens,scrooge,navidad,resumen,libros,alerta spoiler,pasta clara",
    "categoryId": "24",
    "n8n": true
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "12:00",
+   "formato": "economia-extra",
+   "url": "https://raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/2026-12-18_paga_extra.mp4",
+   "title": "Tu paga extra de Navidad NO es un regalo 💸 #shorts",
+   "description": "La paga extra de Navidad empezó en 1944 como una semana de sueldo para parte de la industria y se hizo general en 1945. Y no es un regalo: es sueldo tuyo.\n\n¿12 pagas o 14? Escribe el número 👇\n\nFuentes: RTVC (órdenes de 1944 y 1945), Estatuto de los Trabajadores (art. 31).\n\n#pagaextra #navidad #sueldo #economia\n\nPasta Clara: el dinero detrás de todo, retos y resúmenes.",
+   "tags": "paga extra,paga extra navidad,14 pagas,12 pagas,sueldo,nomina,economia,pasta clara",
+   "categoryId": "27",
+   "n8n": true
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "16:30",
+   "formato": "reto-extra",
+   "url": "https://raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/2026-12-18_reto_centimo.mp4",
+   "title": "¿1.000.000 € hoy o 1 céntimo que se dobla 30 días? 🪙 #shorts",
+   "description": "¿Qué eliges: un millón de euros hoy o un céntimo que se dobla cada día hasta el día 30?\n\nEscribe A o B antes de ver la solución 👇\n\n#reto #acertijo #dinero #matematicas\n\nPasta Clara: el dinero detrás de todo, retos y resúmenes.",
+   "tags": "reto,acertijo,centimo que se dobla,matematicas,dinero,pasta clara",
+   "categoryId": "24",
+   "n8n": true
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "12:00",
+   "formato": "resumen-extra",
+   "url": "https://raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/2026-12-19_vuelta_mundo_80.mp4",
+   "title": "La vuelta al mundo en 80 días en 1 minuto: ¿le salió rentable? 🌍 #shorts",
+   "description": "⚠️ ALERTA SPOILER: la historia de «La vuelta al mundo en ochenta días» (Julio Verne, 1872), final incluido, contada con nuestras palabras.\n\n¿Le salió rentable? Escribe SÍ o NO 👇\n\n#julioverne #libros #resumen #clasicos\n\nPasta Clara: el dinero detrás de todo, retos y resúmenes.",
+   "tags": "la vuelta al mundo en 80 dias,julio verne,phileas fogg,resumen,libros,alerta spoiler,pasta clara",
+   "categoryId": "24",
+   "n8n": true
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "16:30",
+   "formato": "economia-extra",
+   "url": "https://raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/2026-12-19_uvas.mp4",
+   "title": "¿Las 12 uvas las inventó el marketing? 🍇 #shorts",
+   "description": "La historia famosa dice que las 12 uvas nacieron en 1909 para vender una cosecha. Pero en 1894 la prensa ya hablaba de ellas.\n\n¿Llegas a las 12 a tiempo? Escribe SÍ o NO 👇\n\nFuentes: Qué! (3-dic-2026), The Objective.\n\n#nochevieja #uvas #navidad #curiosidades\n\nPasta Clara: el dinero detrás de todo, retos y resúmenes.",
+   "tags": "uvas nochevieja,12 uvas,origen uvas,nochevieja,curiosidades,economia,pasta clara",
+   "categoryId": "27",
+   "n8n": true
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "12:00",
+   "formato": "reto-extra",
+   "url": "https://raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/2026-12-20_reto_juguetes.mp4",
+   "title": "5 ayudantes, 5 juguetes, 5 minutos… ¿y 100? 🧸 #shorts",
+   "description": "Si 5 ayudantes hacen 5 juguetes en 5 minutos, ¿cuánto tardan 100 ayudantes en hacer 100 juguetes?\n\nEscribe SOLO el número antes de ver la solución 👇\n\n#reto #acertijo #logica #navidad\n\nPasta Clara: el dinero detrás de todo, retos y resúmenes.",
+   "tags": "reto,acertijo,logica,matematicas,navidad,pasta clara",
+   "categoryId": "24",
+   "n8n": true
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "16:30",
+   "formato": "resumen-extra",
+   "url": "https://raw.githubusercontent.com/Fernando-Fuentes-Jimenez/MetaMusic/pasta-clara-media/2026-12-20_frankenstein.mp4",
+   "title": "Frankenstein en 1 minuto: ¿quién es el monstruo? ⚡ #shorts",
+   "description": "⚠️ ALERTA SPOILER: la historia de «Frankenstein» (Mary Shelley, 1818), final incluido, contada con nuestras palabras.\n\n¿Quién es el monstruo? V de Víctor o C de criatura 👇\n\n#frankenstein #maryshelley #libros #resumen\n\nPasta Clara: el dinero detrás de todo, retos y resúmenes.",
+   "tags": "frankenstein,mary shelley,resumen,libros,clasicos,alerta spoiler,pasta clara",
+   "categoryId": "24",
+   "n8n": true
   }
  ]
 }

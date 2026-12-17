@@ -1,0 +1,233 @@
+{
+ "tag": "RETO",
+ "accent": "#ffd34d",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "¿Un millón de euros hoy, o un céntimo que se dobla cada día durante un mes?",
+     "chunks": [
+      "¿1.000.000 € hoy",
+      "o 1 céntimo",
+      "que se dobla cada día?"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "💶",
+     "at": 0,
+     "y": 470,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "A: 1.000.000 €",
+     "at": 0,
+     "y": 760,
+     "size": 100,
+     "color": "#36d399",
+     "delay": 0.3
+    },
+    {
+     "type": "text",
+     "text": "B: 1 céntimo ×2",
+     "at": 0,
+     "y": 930,
+     "size": 100,
+     "color": "ACC",
+     "delay": 2
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "El primer día tienes un céntimo. El segundo, dos. El tercero, cuatro. Y así hasta el día treinta.",
+     "chunks": [
+      "Día 1: 1 céntimo",
+      "Día 2: 2 céntimos",
+      "Día 3: 4 céntimos",
+      "…hasta el día 30"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🪙",
+     "at": 0,
+     "y": 430,
+     "size": 200
+    },
+    {
+     "type": "text",
+     "text": "Día 1 → 0,01 €",
+     "at": 0,
+     "y": 650,
+     "size": 84,
+     "color": "#ffffff",
+     "delay": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Día 2 → 0,02 €",
+     "at": 0,
+     "y": 780,
+     "size": 84,
+     "color": "#ffffff",
+     "delay": 2
+    },
+    {
+     "type": "text",
+     "text": "Día 3 → 0,04 €",
+     "at": 0,
+     "y": 910,
+     "size": 84,
+     "color": "#ffffff",
+     "delay": 3.4
+    },
+    {
+     "type": "text",
+     "text": "Día 30 → ¿?",
+     "at": 0,
+     "y": 1060,
+     "size": 100,
+     "color": "ACC",
+     "delay": 5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Escribe A o B en comentarios. Tienes cinco segundos.",
+     "chunks": [
+      "Escribe A o B",
+      "en comentarios"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "A: el millón   B: el céntimo",
+     "at": 0,
+     "y": 390,
+     "size": 68,
+     "color": "#ffffff"
+    },
+    {
+     "type": "countdown",
+     "after": 0,
+     "delay": 0.2,
+     "n": 5,
+     "y": 740,
+     "r": 230,
+     "color": "ACC"
+    }
+   ],
+   "tail": 5.8
+  },
+  {
+   "sentences": [
+    {
+     "tts": "El día diez, el céntimo va por cinco euros con doce. Vaya birria.",
+     "chunks": [
+      "Día 10: 5,12 €",
+      "Vaya birria"
+     ]
+    },
+    {
+     "tts": "El día veinte, por cinco mil doscientos cuarenta y dos. Sigue perdiendo.",
+     "chunks": [
+      "Día 20: 5.242 €",
+      "Sigue perdiendo"
+     ]
+    },
+    {
+     "tts": "Pero el día treinta son más de cinco millones trescientos mil euros.",
+     "chunks": [
+      "Pero el día 30:",
+      "¡5.368.709 €!"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "Día 10: 5,12 €",
+     "at": 0,
+     "y": 480,
+     "size": 96,
+     "color": "#ffffff"
+    },
+    {
+     "type": "text",
+     "text": "Día 20: 5.242 €",
+     "at": 1,
+     "y": 640,
+     "size": 96,
+     "color": "#ffffff"
+    },
+    {
+     "type": "count",
+     "to": 5368709,
+     "at": 2,
+     "y": 880,
+     "size": 130,
+     "suffix": " €",
+     "delay": 1
+    },
+    {
+     "type": "stamp",
+     "text": "GANA EL B",
+     "at": 2,
+     "x": 540,
+     "y": 1070,
+     "size": 90,
+     "color": "#36d399",
+     "rot": -7,
+     "delay": 2.8
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Doblar parece lento, hasta que explota. ¿Habías elegido el céntimo? Escribe sí o no.",
+     "chunks": [
+      "Doblar parece lento…",
+      "hasta que explota",
+      "¿Elegiste el céntimo?",
+      "Escribe SÍ o NO"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🚀",
+     "at": 0,
+     "y": 520,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¿SÍ o NO?",
+     "at": 0,
+     "y": 920,
+     "size": 140,
+     "color": "ACC",
+     "delay": 3
+    },
+    {
+     "type": "confetti",
+     "at": 0,
+     "delay": 0.2
+    }
+   ]
+  }
+ ]
+}

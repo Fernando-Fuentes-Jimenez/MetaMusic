@@ -1,0 +1,240 @@
+{
+ "tag": "PAGA EXTRA",
+ "accent": "#36d399",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "Tu paga extra de Navidad nació siendo solo una semana de sueldo.",
+     "chunks": [
+      "Tu paga extra",
+      "nació siendo",
+      "1 semana de sueldo"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "💸",
+     "at": 0,
+     "y": 520,
+     "size": 270
+    },
+    {
+     "type": "stamp",
+     "text": "1 SEMANA",
+     "at": 0,
+     "x": 540,
+     "y": 930,
+     "size": 110,
+     "color": "#ffd34d",
+     "rot": -7,
+     "delay": 2
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "En diciembre de mil novecientos cuarenta y cuatro, una orden dio esa gratificación a parte de los trabajadores de la industria.",
+     "chunks": [
+      "Diciembre de 1944",
+      "Una orden la da a parte",
+      "de la industria"
+     ]
+    },
+    {
+     "tts": "Un año después se hizo general y fija. Luego llegó la de verano.",
+     "chunks": [
+      "1945: general y fija",
+      "Después, la de verano"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "📜",
+     "at": 0,
+     "y": 430,
+     "size": 210
+    },
+    {
+     "type": "text",
+     "text": "1944",
+     "at": 0,
+     "y": 700,
+     "size": 150,
+     "color": "#ffffff",
+     "delay": 0.3
+    },
+    {
+     "type": "text",
+     "text": "1945: para todos",
+     "at": 1,
+     "y": 870,
+     "size": 100,
+     "color": "ACC",
+     "delay": 0.5
+    },
+    {
+     "type": "text",
+     "text": "+ la de verano",
+     "at": 1,
+     "y": 1030,
+     "size": 90,
+     "color": "#ffd34d",
+     "delay": 2.8
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Pero ojo: no es un regalo. Es sueldo tuyo, cobrado en otro momento.",
+     "chunks": [
+      "No es un regalo",
+      "Es sueldo TUYO",
+      "cobrado más tarde"
+     ]
+    },
+    {
+     "tts": "Mil quinientos euros en catorce pagas son veintiún mil al año.",
+     "chunks": [
+      "1.500 € × 14 pagas",
+      "21.000 € al año"
+     ]
+    },
+    {
+     "tts": "Mil setecientos cincuenta en doce pagas: otra vez veintiún mil.",
+     "chunks": [
+      "1.750 € × 12 pagas",
+      "21.000 € también"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🎁",
+     "at": 0,
+     "y": 480,
+     "size": 230,
+     "out": 1
+    },
+    {
+     "type": "stamp",
+     "text": "NO ES REGALO",
+     "at": 0,
+     "x": 540,
+     "y": 860,
+     "size": 90,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 1,
+     "out": 1
+    },
+    {
+     "type": "text",
+     "text": "1.500 € × 14",
+     "at": 1,
+     "y": 540,
+     "size": 110,
+     "color": "#ffffff"
+    },
+    {
+     "type": "text",
+     "text": "1.750 € × 12",
+     "at": 2,
+     "y": 720,
+     "size": 110,
+     "color": "#ffffff"
+    },
+    {
+     "type": "text",
+     "text": "= 21.000 €",
+     "at": 2,
+     "y": 930,
+     "size": 140,
+     "color": "ACC",
+     "delay": 1.8
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Por eso, si la cobras prorrateada, en diciembre no ves nada extra. Ya la llevas cobrando todo el año.",
+     "chunks": [
+      "¿Prorrateada?",
+      "En diciembre no hay extra",
+      "Ya la cobras cada mes"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "📅",
+     "at": 0,
+     "y": 500,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "PRORRATEADA",
+     "at": 0,
+     "y": 820,
+     "size": 110,
+     "color": "ACC",
+     "delay": 0.5
+    },
+    {
+     "type": "text",
+     "text": "un trocito cada mes",
+     "at": 0,
+     "y": 980,
+     "size": 76,
+     "color": "#ffffff",
+     "delay": 3
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "¿Tú qué prefieres, doce pagas o catorce? Escribe el número.",
+     "chunks": [
+      "¿Qué prefieres?",
+      "¿12 pagas o 14?",
+      "Escribe el número"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🤔",
+     "at": 0,
+     "y": 490,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¿12 o 14?",
+     "at": 0,
+     "y": 870,
+     "size": 170,
+     "color": "ACC",
+     "delay": 1
+    },
+    {
+     "type": "footer",
+     "at": 0,
+     "text": "Fuentes: RTVC (órdenes de 1944 y 1945) · Estatuto de los Trabajadores, art. 31"
+    }
+   ]
+  }
+ ]
+}

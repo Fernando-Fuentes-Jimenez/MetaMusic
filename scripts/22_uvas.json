@@ -1,0 +1,225 @@
+{
+ "tag": "NOCHEVIEJA",
+ "accent": "#b388ff",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "Te han contado que las doce uvas se inventaron para vender una cosecha. No es del todo verdad.",
+     "chunks": [
+      "Las 12 uvas:",
+      "¿un invento para vender?",
+      "No es del todo verdad"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🍇",
+     "at": 0,
+     "y": 520,
+     "size": 280
+    },
+    {
+     "type": "stamp",
+     "text": "¿MARKETING?",
+     "at": 0,
+     "x": 540,
+     "y": 930,
+     "size": 96,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 2.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "La historia famosa dice que en mil novecientos nueve sobró mucha uva.",
+     "chunks": [
+      "La historia famosa:",
+      "1909, sobró mucha uva"
+     ]
+    },
+    {
+     "tts": "Y los productores la vendieron como uvas de la suerte, en paquetes de doce.",
+     "chunks": [
+      "La vendieron como",
+      "«uvas de la suerte»",
+      "en paquetes de 12"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🚚",
+     "at": 0,
+     "y": 430,
+     "size": 210
+    },
+    {
+     "type": "text",
+     "text": "1909",
+     "at": 0,
+     "y": 700,
+     "size": 150,
+     "color": "ACC",
+     "delay": 0.8
+    },
+    {
+     "type": "text",
+     "text": "12 uvas = 12 meses",
+     "at": 1,
+     "y": 900,
+     "size": 90,
+     "color": "#ffffff",
+     "delay": 2.2
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Pero hay periódicos de enero de mil ochocientos noventa y cuatro que ya hablan de familias comiendo uvas con las campanadas.",
+     "chunks": [
+      "Periódicos de enero de 1894",
+      "ya hablan de familias",
+      "comiendo uvas",
+      "con las campanadas"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "📰",
+     "at": 0,
+     "y": 470,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "1894",
+     "at": 0,
+     "y": 780,
+     "size": 170,
+     "color": "ACC",
+     "delay": 1
+    },
+    {
+     "type": "stamp",
+     "text": "15 AÑOS ANTES",
+     "at": 0,
+     "x": 540,
+     "y": 1020,
+     "size": 90,
+     "color": "#ffd34d",
+     "rot": -7,
+     "delay": 4
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Otra versión dice que fue una burla a los ricos de Madrid, que tomaban uvas y champán.",
+     "chunks": [
+      "Otra versión:",
+      "una burla a los ricos",
+      "de uvas y champán"
+     ]
+    },
+    {
+     "tts": "La campaña de la uva no inventó la tradición: la hizo enorme.",
+     "chunks": [
+      "El negocio no la inventó",
+      "La hizo ENORME"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🥂",
+     "at": 0,
+     "y": 470,
+     "size": 240,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "📈",
+     "at": 1,
+     "y": 470,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¿UNA BURLA?",
+     "at": 0,
+     "y": 800,
+     "size": 110,
+     "color": "#ffffff",
+     "delay": 1
+    },
+    {
+     "type": "text",
+     "text": "NEGOCIO REDONDO",
+     "at": 1,
+     "y": 1000,
+     "size": 96,
+     "color": "ACC",
+     "delay": 1.2
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Y más de un siglo después seguimos atragantándonos. ¿Llegas a las doce a tiempo? Escribe sí o no.",
+     "chunks": [
+      "Más de un siglo después…",
+      "seguimos atragantándonos",
+      "¿Llegas a las 12?",
+      "Escribe SÍ o NO"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🕛",
+     "at": 0,
+     "y": 490,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¿LLEGAS A LAS 12?",
+     "at": 0,
+     "y": 800,
+     "size": 96,
+     "color": "ACC",
+     "delay": 3
+    },
+    {
+     "type": "text",
+     "text": "SÍ o NO",
+     "at": 0,
+     "y": 980,
+     "size": 130,
+     "color": "#ffffff",
+     "delay": 4.4
+    },
+    {
+     "type": "footer",
+     "at": 0,
+     "text": "Fuentes: Qué! (3-dic-2026) · The Objective · National Geographic"
+    }
+   ]
+  }
+ ]
+}

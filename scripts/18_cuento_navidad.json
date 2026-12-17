@@ -1,0 +1,317 @@
+{
+ "tag": "ALERTA SPOILER",
+ "accent": "#ff8fab",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "El tacaño más famoso de la Navidad cambió en una sola noche. Alerta, spoiler: cuento el final.",
+     "chunks": [
+      "El tacaño más famoso",
+      "cambió en UNA noche",
+      "ALERTA SPOILER",
+      "cuento el final"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🎄",
+     "at": 0,
+     "y": 520,
+     "size": 270
+    },
+    {
+     "type": "stamp",
+     "text": "SPOILER",
+     "at": 0,
+     "x": 540,
+     "y": 950,
+     "size": 110,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 3.2
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Cuento de Navidad, de Charles Dickens, mil ochocientos cuarenta y tres.",
+     "chunks": [
+      "Cuento de Navidad",
+      "Charles Dickens, 1843"
+     ]
+    },
+    {
+     "tts": "Scrooge es un prestamista rico y solo. Odia la Navidad y paga una miseria a su empleado, Bob.",
+     "chunks": [
+      "Scrooge: rico y solo",
+      "Odia la Navidad",
+      "Paga una miseria a Bob"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "📖",
+     "at": 0,
+     "y": 480,
+     "size": 230,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "🪙",
+     "at": 1,
+     "y": 480,
+     "size": 230
+    },
+    {
+     "type": "text",
+     "text": "LONDRES, 1843",
+     "at": 0,
+     "y": 770,
+     "size": 100,
+     "color": "ACC"
+    },
+    {
+     "type": "text",
+     "text": "«Paparruchas»",
+     "at": 1,
+     "y": 1000,
+     "size": 90,
+     "color": "#ffffff",
+     "delay": 1.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "En Nochebuena se le aparece Marley, su socio, muerto hace siete años.",
+     "chunks": [
+      "Nochebuena",
+      "Aparece su socio Marley",
+      "muerto hace 7 años"
+     ]
+    },
+    {
+     "tts": "Arrastra cadenas hechas de su propia avaricia, y le avisa: vendrán tres espíritus.",
+     "chunks": [
+      "Arrastra cadenas",
+      "por su avaricia",
+      "Vendrán 3 espíritus"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "👻",
+     "at": 0,
+     "y": 480,
+     "size": 260
+    },
+    {
+     "type": "emoji",
+     "ch": "⛓",
+     "at": 1,
+     "y": 770,
+     "size": 180
+    },
+    {
+     "type": "text",
+     "text": "3 ESPÍRITUS",
+     "at": 1,
+     "y": 1030,
+     "size": 110,
+     "color": "ACC",
+     "delay": 3.2
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "El primero le enseña el pasado: un niño solo, y una novia que lo dejó porque él prefería el dinero.",
+     "chunks": [
+      "1.º: el PASADO",
+      "Un niño solo",
+      "Su novia lo dejó",
+      "por preferir el dinero"
+     ]
+    },
+    {
+     "tts": "El segundo, el presente: la familia de Bob cena con muy poco, y su hijo pequeño, Tim, está enfermo.",
+     "chunks": [
+      "2.º: el PRESENTE",
+      "Bob cena con muy poco",
+      "Su hijo Tim está enfermo"
+     ]
+    },
+    {
+     "tts": "El tercero, el futuro: Tim ha muerto. Y hay una tumba que nadie llora, la de Scrooge.",
+     "chunks": [
+      "3.º: el FUTURO",
+      "Tim ha muerto",
+      "Una tumba sin lágrimas:",
+      "la de Scrooge"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🕯",
+     "at": 0,
+     "y": 480,
+     "size": 230,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "🍽",
+     "at": 1,
+     "y": 480,
+     "size": 230,
+     "out": 2
+    },
+    {
+     "type": "emoji",
+     "ch": "🪦",
+     "at": 2,
+     "y": 480,
+     "size": 250
+    },
+    {
+     "type": "text",
+     "text": "PASADO",
+     "at": 0,
+     "y": 760,
+     "size": 110,
+     "color": "ACC"
+    },
+    {
+     "type": "text",
+     "text": "PRESENTE",
+     "at": 1,
+     "y": 890,
+     "size": 110,
+     "color": "#ffd34d"
+    },
+    {
+     "type": "text",
+     "text": "FUTURO",
+     "at": 2,
+     "y": 1020,
+     "size": 110,
+     "color": "#9aa6ff"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Se despierta, y es la mañana de Navidad. Aún está a tiempo.",
+     "chunks": [
+      "Se despierta:",
+      "es Navidad",
+      "Aún está a tiempo"
+     ]
+    },
+    {
+     "tts": "Manda un pavo enorme a casa de Bob, le sube el sueldo y ayuda a Tim, que se salva.",
+     "chunks": [
+      "Manda un pavo a Bob",
+      "Le sube el sueldo",
+      "Y Tim se salva"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🌅",
+     "at": 0,
+     "y": 480,
+     "size": 230,
+     "out": 1
+    },
+    {
+     "type": "emoji",
+     "ch": "🦃",
+     "at": 1,
+     "y": 480,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¡SUBE EL SUELDO!",
+     "at": 1,
+     "y": 780,
+     "size": 100,
+     "color": "#36d399",
+     "delay": 2.0
+    },
+    {
+     "type": "stamp",
+     "text": "TIM VIVE",
+     "at": 1,
+     "x": 540,
+     "y": 1020,
+     "size": 100,
+     "color": "#ffd34d",
+     "rot": -7,
+     "delay": 4.0
+    },
+    {
+     "type": "confetti",
+     "at": 1,
+     "delay": 3.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Desde entonces, nadie celebró la Navidad mejor que él. ¿Tú crees que un tacaño puede cambiar? Escribe sí o no.",
+     "chunks": [
+      "Nadie la celebró mejor",
+      "¿Un tacaño puede cambiar?",
+      "Escribe SÍ o NO"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🎁",
+     "at": 0,
+     "y": 500,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¿CAMBIAN?",
+     "at": 0,
+     "y": 790,
+     "size": 130,
+     "color": "ACC",
+     "delay": 3.0
+    },
+    {
+     "type": "text",
+     "text": "SÍ o NO",
+     "at": 0,
+     "y": 970,
+     "size": 130,
+     "color": "#ffffff",
+     "delay": 5.0
+    }
+   ]
+  }
+ ]
+}

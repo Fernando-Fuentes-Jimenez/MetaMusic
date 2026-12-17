@@ -1,0 +1,237 @@
+{
+ "tag": "LOTERÍA",
+ "accent": "#ffd34d",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "De los veinte euros de tu décimo, seis no vuelven en premios. Nunca.",
+     "chunks": [
+      "De los 20 € de tu décimo",
+      "6 € no vuelven",
+      "en premios"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🎟",
+     "at": 0,
+     "y": 520,
+     "size": 280
+    },
+    {
+     "type": "count",
+     "to": 6,
+     "at": 0,
+     "y": 880,
+     "size": 220,
+     "suffix": " €",
+     "color": "#ff5f5f",
+     "delay": 1.4
+    },
+    {
+     "type": "stamp",
+     "text": "NO VUELVEN",
+     "at": 0,
+     "x": 540,
+     "y": 1070,
+     "size": 76,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 2.8
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "La Lotería de Navidad destina a premios el setenta por ciento. De cada décimo, catorce euros van al bote de premios.",
+     "chunks": [
+      "El 70 % va a premios",
+      "De cada décimo de 20 €",
+      "14 € van a premios"
+     ]
+    },
+    {
+     "tts": "Los otros seis cubren la comisión de las administraciones, los gastos y lo que se queda el Estado.",
+     "chunks": [
+      "Los otros 6 €:",
+      "comisiones, gastos",
+      "y el Estado"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "coins",
+     "at": 0,
+     "y": 480,
+     "n": 20,
+     "hl": 14,
+     "hl_at": 0
+    },
+    {
+     "type": "text",
+     "text": "14 € a premios",
+     "at": 0,
+     "y": 740,
+     "size": 100,
+     "color": "#ffd34d",
+     "delay": 4.0
+    },
+    {
+     "type": "text",
+     "text": "6 € no",
+     "at": 1,
+     "y": 900,
+     "size": 100,
+     "color": "#ff8a8a"
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Este año, si se vende todo, son cuatro mil cien millones de euros en décimos.",
+     "chunks": [
+      "Si se vende todo:",
+      "4.100 millones de €"
+     ]
+    },
+    {
+     "tts": "Y se reparten dos mil ochocientos setenta millones.",
+     "chunks": [
+      "En premios:",
+      "2.870 millones"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "💰",
+     "at": 0,
+     "y": 430,
+     "size": 210
+    },
+    {
+     "type": "bars",
+     "at": 0,
+     "y": 700,
+     "gap": 190,
+     "items": [
+      {
+       "label": "En décimos",
+       "text": "4.100 M€",
+       "frac": 1,
+       "at": 0,
+       "delay": 1,
+       "color": "#4cc9f0"
+      },
+      {
+       "label": "En premios",
+       "text": "2.870 M€",
+       "frac": 0.7,
+       "at": 1,
+       "color": "ACC"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "¿Y que te toque el Gordo? Hay cien mil números y solo uno gana: una opción entre cien mil.",
+     "chunks": [
+      "¿Y el Gordo?",
+      "Hay 100.000 números",
+      "1 entre 100.000"
+     ]
+    },
+    {
+     "tts": "Lo de recuperar al menos los veinte euros es más fácil: alrededor de un catorce por ciento, uno de cada siete.",
+     "chunks": [
+      "Recuperar los 20 €:",
+      "cerca del 14 %",
+      "1 de cada 7"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🍀",
+     "at": 0,
+     "y": 430,
+     "size": 210
+    },
+    {
+     "type": "count",
+     "to": 100000,
+     "at": 0,
+     "y": 700,
+     "size": 130,
+     "prefix": "1 entre ",
+     "delay": 2.2
+    },
+    {
+     "type": "text",
+     "text": "Recuperas: 1 de cada 7",
+     "at": 1,
+     "y": 940,
+     "size": 84,
+     "color": "#36d399",
+     "delay": 2.5
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Vamos, que no compras una inversión: compras ilusión y tema de conversación. ¿Tú juegas este año? Escribe sí o no.",
+     "chunks": [
+      "No es una inversión:",
+      "compras ilusión",
+      "¿Juegas este año?",
+      "Escribe SÍ o NO"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🎄",
+     "at": 0,
+     "y": 500,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "¿JUEGAS?",
+     "at": 0,
+     "y": 790,
+     "size": 140,
+     "color": "ACC",
+     "delay": 3.5
+    },
+    {
+     "type": "text",
+     "text": "SÍ o NO",
+     "at": 0,
+     "y": 970,
+     "size": 130,
+     "color": "#ffffff",
+     "delay": 4.8
+    },
+    {
+     "type": "footer",
+     "at": 0,
+     "text": "Fuentes: SELAE (emisión 2026) vía Atlántico · Roams vía Diari Més · +18"
+    }
+   ]
+  }
+ ]
+}

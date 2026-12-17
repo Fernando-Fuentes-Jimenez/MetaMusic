@@ -1,0 +1,255 @@
+{
+ "tag": "RETO",
+ "accent": "#36d399",
+ "scenes": [
+  {
+   "sentences": [
+    {
+     "tts": "Compra, vende, compra, vende. ¿Cuánto dinero has ganado? Ojo, que tiene trampa.",
+     "chunks": [
+      "Compra, vende, compra, vende",
+      "¿Cuánto has GANADO?",
+      "Ojo: tiene trampa"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🚲",
+     "at": 0,
+     "y": 540,
+     "size": 280
+    },
+    {
+     "type": "text",
+     "text": "¿CUÁNTO GANAS?",
+     "at": 0,
+     "y": 850,
+     "size": 100,
+     "color": "ACC",
+     "delay": 1.8
+    },
+    {
+     "type": "stamp",
+     "text": "¡TRAMPA!",
+     "at": 0,
+     "x": 540,
+     "y": 1030,
+     "size": 90,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 3.4
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Compras una bici por sesenta euros y la vendes por setenta.",
+     "chunks": [
+      "Compras una bici: 60 €",
+      "La vendes: 70 €"
+     ]
+    },
+    {
+     "tts": "Te arrepientes: la vuelves a comprar por ochenta, y la vendes otra vez por noventa.",
+     "chunks": [
+      "Te arrepientes…",
+      "La recompras: 80 €",
+      "La vendes: 90 €"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🚲",
+     "at": 0,
+     "y": 410,
+     "size": 200
+    },
+    {
+     "type": "text",
+     "text": "Compras: 60 €",
+     "at": 0,
+     "y": 620,
+     "size": 86,
+     "color": "#ff8a8a",
+     "delay": 0.3
+    },
+    {
+     "type": "text",
+     "text": "Vendes: 70 €",
+     "at": 0,
+     "y": 750,
+     "size": 86,
+     "color": "#36d399",
+     "delay": 2.0
+    },
+    {
+     "type": "text",
+     "text": "Compras: 80 €",
+     "at": 1,
+     "y": 900,
+     "size": 86,
+     "color": "#ff8a8a",
+     "delay": 1.2
+    },
+    {
+     "type": "text",
+     "text": "Vendes: 90 €",
+     "at": 1,
+     "y": 1030,
+     "size": 86,
+     "color": "#36d399",
+     "delay": 3.2
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "¿Cuánto has ganado en total? Escribe solo el número en comentarios.",
+     "chunks": [
+      "¿Cuánto ganas en total?",
+      "Escribe SOLO el número"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "text",
+     "text": "60 → 70 → 80 → 90",
+     "at": 0,
+     "y": 390,
+     "size": 84,
+     "color": "#ffffff"
+    },
+    {
+     "type": "countdown",
+     "after": 0,
+     "delay": 0.2,
+     "n": 5,
+     "y": 740,
+     "r": 230,
+     "color": "ACC"
+    }
+   ],
+   "tail": 5.8
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Muchos dicen diez, porque restan diez al volver a comprarla más cara. Pero no.",
+     "chunks": [
+      "Muchos dicen 10 €",
+      "restan la recompra",
+      "Pero NO"
+     ]
+    },
+    {
+     "tts": "Suma todo lo que pagas: sesenta más ochenta, ciento cuarenta.",
+     "chunks": [
+      "Lo que pagas:",
+      "60 + 80 = 140 €"
+     ]
+    },
+    {
+     "tts": "Y todo lo que cobras: setenta más noventa, ciento sesenta. Has ganado veinte euros.",
+     "chunks": [
+      "Lo que cobras:",
+      "70 + 90 = 160 €",
+      "Ganas 20 €"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "stamp",
+     "text": "10 € NO",
+     "at": 0,
+     "x": 540,
+     "y": 480,
+     "size": 100,
+     "color": "#ff5f5f",
+     "rot": -7,
+     "delay": 0.6,
+     "out": 1
+    },
+    {
+     "type": "text",
+     "text": "Pagas: 140 €",
+     "at": 1,
+     "y": 560,
+     "size": 110,
+     "color": "#ff8a8a"
+    },
+    {
+     "type": "text",
+     "text": "Cobras: 160 €",
+     "at": 2,
+     "y": 750,
+     "size": 110,
+     "color": "#36d399"
+    },
+    {
+     "type": "stamp",
+     "text": "+20 €",
+     "at": 2,
+     "x": 540,
+     "y": 1010,
+     "size": 140,
+     "color": "#ffd34d",
+     "rot": -7,
+     "delay": 4.2
+    }
+   ]
+  },
+  {
+   "sentences": [
+    {
+     "tts": "Son dos negocios distintos, y en cada uno ganas diez. ¿Habías puesto veinte? Escribe sí o no.",
+     "chunks": [
+      "Son 2 negocios distintos",
+      "10 € + 10 €",
+      "¿Pusiste 20?",
+      "Escribe SÍ o NO"
+     ]
+    }
+   ],
+   "elements": [
+    {
+     "type": "emoji",
+     "ch": "🧠",
+     "at": 0,
+     "y": 520,
+     "size": 240
+    },
+    {
+     "type": "text",
+     "text": "10 € + 10 € = 20 €",
+     "at": 0,
+     "y": 780,
+     "size": 96,
+     "color": "#ffd34d",
+     "delay": 1.2
+    },
+    {
+     "type": "text",
+     "text": "¿SÍ o NO?",
+     "at": 0,
+     "y": 1010,
+     "size": 140,
+     "color": "ACC",
+     "delay": 4.0
+    },
+    {
+     "type": "confetti",
+     "at": 0,
+     "delay": 0.2
+    }
+   ]
+  }
+ ]
+}
